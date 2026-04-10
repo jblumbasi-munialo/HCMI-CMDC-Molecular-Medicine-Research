@@ -1,0 +1,9 @@
+drug,gene,mechanism,eligible_patients
+APR-246,TP53,p53 reactivator / Wee1 inhibitor,93
+AZD1775,TP53,p53 reactivator / Wee1 inhibitor,93
+COTI-2,TP53,p53 reactivator / Wee1 inhibitor,93
+MK-1775,TP53,p53 reactivator / Wee1 inhibitor,93
+CPI-0610,MYC,BET inhibitor,41
+GS-626510,MYC,BET inhibitor,41
+JQ1,MYC,BET inhibitor,41
+OTX-015,MYC,BET inhibitor,41
