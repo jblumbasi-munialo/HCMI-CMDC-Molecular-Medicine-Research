@@ -1,0 +1,39 @@
+============================================================
+PATIENT DRUG DISCOVERY REPORT
+============================================================
+Patient ID: HCMI-CMDC-0018
+Risk Score: 60.5/100
+Mutations: TP53, PIK3CA, TTN, MUC16, USH2A, RYR2, PTEN, APC, NOTCH1, ATM
+
+RECOMMENDED THERAPIES:
+----------------------------------------
+
+Drug: APR-246
+Target: TP53
+Mechanism: p53 reactivator / Wee1 inhibitor
+Status: Clinical Trial (Phase II/III)
+Priority: High
+
+Drug: COTI-2
+Target: TP53
+Mechanism: p53 reactivator / Wee1 inhibitor
+Status: Clinical Trial (Phase II/III)
+Priority: High
+
+Drug: AZD1775
+Target: TP53
+Mechanism: p53 reactivator / Wee1 inhibitor
+Status: Clinical Trial (Phase II/III)
+Priority: High
+
+Drug: MK-1775
+Target: TP53
+Mechanism: p53 reactivator / Wee1 inhibitor
+Status: Clinical Trial (Phase II/III)
+Priority: High
+
+Drug: Alpelisib (Piqray)
+Target: PIK3CA
+Mechanism: PI3K alpha inhibitor
+Status: FDA Approved (Alpelisib)
+Priority: High

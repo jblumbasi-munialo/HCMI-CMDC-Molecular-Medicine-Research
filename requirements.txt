@@ -1,7 +1,1390 @@
-pandas>=1.3.0
-numpy>=1.21.0
-matplotlib>=3.4.0
-seaborn>=0.11.0
-scikit-image>=0.18.0
-opencv-python>=4.5.0
-scipy>=1.7.0
+patient_id,gene,drug,mechanism,approval,risk_score,priority
+HCMI-CMDC-0002,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),44.03346230756864,Medium
+HCMI-CMDC-0002,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),44.03346230756864,Medium
+HCMI-CMDC-0002,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),44.03346230756864,Medium
+HCMI-CMDC-0002,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),44.03346230756864,Medium
+HCMI-CMDC-0002,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),44.03346230756864,Medium
+HCMI-CMDC-0002,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),44.03346230756864,Medium
+HCMI-CMDC-0002,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),44.03346230756864,Medium
+HCMI-CMDC-0003,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),51.400065823536735,High
+HCMI-CMDC-0003,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),51.400065823536735,High
+HCMI-CMDC-0003,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),51.400065823536735,High
+HCMI-CMDC-0003,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),51.400065823536735,High
+HCMI-CMDC-0003,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),51.400065823536735,High
+HCMI-CMDC-0003,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),51.400065823536735,High
+HCMI-CMDC-0003,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),51.400065823536735,High
+HCMI-CMDC-0003,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),51.400065823536735,High
+HCMI-CMDC-0003,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),51.400065823536735,High
+HCMI-CMDC-0003,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),51.400065823536735,High
+HCMI-CMDC-0003,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),51.400065823536735,High
+HCMI-CMDC-0003,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),51.400065823536735,High
+HCMI-CMDC-0003,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,51.400065823536735,High
+HCMI-CMDC-0003,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,51.400065823536735,High
+HCMI-CMDC-0003,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,51.400065823536735,High
+HCMI-CMDC-0004,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),33.327392549366564,Low
+HCMI-CMDC-0004,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),33.327392549366564,Low
+HCMI-CMDC-0004,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),33.327392549366564,Low
+HCMI-CMDC-0004,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),33.327392549366564,Low
+HCMI-CMDC-0004,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,33.327392549366564,Low
+HCMI-CMDC-0004,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,33.327392549366564,Low
+HCMI-CMDC-0004,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,33.327392549366564,Low
+HCMI-CMDC-0004,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,33.327392549366564,Low
+HCMI-CMDC-0005,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),38.68260534487678,Medium
+HCMI-CMDC-0005,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),38.68260534487678,Medium
+HCMI-CMDC-0005,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),38.68260534487678,Medium
+HCMI-CMDC-0005,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),38.68260534487678,Medium
+HCMI-CMDC-0005,BRCA1,Olaparib (Lynparza),PARP inhibitor,FDA Approved,38.68260534487678,Medium
+HCMI-CMDC-0005,BRCA1,Niraparib (Zejula),PARP inhibitor,FDA Approved,38.68260534487678,Medium
+HCMI-CMDC-0005,BRCA1,Rucaparib (Rubraca),PARP inhibitor,FDA Approved,38.68260534487678,Medium
+HCMI-CMDC-0005,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),38.68260534487678,Medium
+HCMI-CMDC-0005,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),38.68260534487678,Medium
+HCMI-CMDC-0005,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),38.68260534487678,Medium
+HCMI-CMDC-0005,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),38.68260534487678,Medium
+HCMI-CMDC-0006,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),40.5842609134396,Medium
+HCMI-CMDC-0006,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),40.5842609134396,Medium
+HCMI-CMDC-0006,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),40.5842609134396,Medium
+HCMI-CMDC-0006,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),40.5842609134396,Medium
+HCMI-CMDC-0006,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),40.5842609134396,Medium
+HCMI-CMDC-0006,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),40.5842609134396,Medium
+HCMI-CMDC-0006,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),40.5842609134396,Medium
+HCMI-CMDC-0006,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,40.5842609134396,Medium
+HCMI-CMDC-0006,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,40.5842609134396,Medium
+HCMI-CMDC-0006,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,40.5842609134396,Medium
+HCMI-CMDC-0007,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,24.861069162292853,Low
+HCMI-CMDC-0007,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,24.861069162292853,Low
+HCMI-CMDC-0007,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,24.861069162292853,Low
+HCMI-CMDC-0007,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,24.861069162292853,Low
+HCMI-CMDC-0008,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),49.52265502422329,Medium
+HCMI-CMDC-0008,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),49.52265502422329,Medium
+HCMI-CMDC-0008,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),49.52265502422329,Medium
+HCMI-CMDC-0008,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),49.52265502422329,Medium
+HCMI-CMDC-0008,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),49.52265502422329,Medium
+HCMI-CMDC-0008,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),49.52265502422329,Medium
+HCMI-CMDC-0008,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),49.52265502422329,Medium
+HCMI-CMDC-0008,BRAF,Vemurafenib (Zelboraf),BRAF inhibitor,FDA Approved,49.52265502422329,Medium
+HCMI-CMDC-0008,BRAF,Dabrafenib (Tafinlar),BRAF inhibitor,FDA Approved,49.52265502422329,Medium
+HCMI-CMDC-0008,BRAF,Encorafenib,BRAF inhibitor,FDA Approved,49.52265502422329,Medium
+HCMI-CMDC-0008,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,49.52265502422329,Medium
+HCMI-CMDC-0008,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,49.52265502422329,Medium
+HCMI-CMDC-0008,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,49.52265502422329,Medium
+HCMI-CMDC-0009,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),26.458296938468862,Low
+HCMI-CMDC-0009,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),26.458296938468862,Low
+HCMI-CMDC-0009,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),26.458296938468862,Low
+HCMI-CMDC-0009,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),26.458296938468862,Low
+HCMI-CMDC-0010,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.76666009150591,Medium
+HCMI-CMDC-0010,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.76666009150591,Medium
+HCMI-CMDC-0010,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.76666009150591,Medium
+HCMI-CMDC-0010,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.76666009150591,Medium
+HCMI-CMDC-0011,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),34.89883568042763,Low
+HCMI-CMDC-0011,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),34.89883568042763,Low
+HCMI-CMDC-0011,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),34.89883568042763,Low
+HCMI-CMDC-0011,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),34.89883568042763,Low
+HCMI-CMDC-0012,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),31.522763164393428,Low
+HCMI-CMDC-0012,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),31.522763164393428,Low
+HCMI-CMDC-0012,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),31.522763164393428,Low
+HCMI-CMDC-0013,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),37.08199173381861,Medium
+HCMI-CMDC-0013,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),37.08199173381861,Medium
+HCMI-CMDC-0013,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),37.08199173381861,Medium
+HCMI-CMDC-0013,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),37.08199173381861,Medium
+HCMI-CMDC-0013,BRCA1,Olaparib (Lynparza),PARP inhibitor,FDA Approved,37.08199173381861,Medium
+HCMI-CMDC-0013,BRCA1,Niraparib (Zejula),PARP inhibitor,FDA Approved,37.08199173381861,Medium
+HCMI-CMDC-0013,BRCA1,Rucaparib (Rubraca),PARP inhibitor,FDA Approved,37.08199173381861,Medium
+HCMI-CMDC-0014,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),56.10628548427263,High
+HCMI-CMDC-0014,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),56.10628548427263,High
+HCMI-CMDC-0014,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),56.10628548427263,High
+HCMI-CMDC-0014,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),56.10628548427263,High
+HCMI-CMDC-0014,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),56.10628548427263,High
+HCMI-CMDC-0014,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),56.10628548427263,High
+HCMI-CMDC-0014,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),56.10628548427263,High
+HCMI-CMDC-0015,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),50.72892639731734,High
+HCMI-CMDC-0015,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),50.72892639731734,High
+HCMI-CMDC-0015,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),50.72892639731734,High
+HCMI-CMDC-0015,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),50.72892639731734,High
+HCMI-CMDC-0015,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),50.72892639731734,High
+HCMI-CMDC-0015,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),50.72892639731734,High
+HCMI-CMDC-0015,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),50.72892639731734,High
+HCMI-CMDC-0015,BRAF,Vemurafenib (Zelboraf),BRAF inhibitor,FDA Approved,50.72892639731734,High
+HCMI-CMDC-0015,BRAF,Dabrafenib (Tafinlar),BRAF inhibitor,FDA Approved,50.72892639731734,High
+HCMI-CMDC-0015,BRAF,Encorafenib,BRAF inhibitor,FDA Approved,50.72892639731734,High
+HCMI-CMDC-0015,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),50.72892639731734,High
+HCMI-CMDC-0015,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),50.72892639731734,High
+HCMI-CMDC-0015,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),50.72892639731734,High
+HCMI-CMDC-0015,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),50.72892639731734,High
+HCMI-CMDC-0016,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),41.34527724610835,Medium
+HCMI-CMDC-0016,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),41.34527724610835,Medium
+HCMI-CMDC-0016,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),41.34527724610835,Medium
+HCMI-CMDC-0016,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),41.34527724610835,Medium
+HCMI-CMDC-0016,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),41.34527724610835,Medium
+HCMI-CMDC-0016,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),41.34527724610835,Medium
+HCMI-CMDC-0016,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),41.34527724610835,Medium
+HCMI-CMDC-0017,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),32.42326634643718,Low
+HCMI-CMDC-0017,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),32.42326634643718,Low
+HCMI-CMDC-0017,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),32.42326634643718,Low
+HCMI-CMDC-0017,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),32.42326634643718,Low
+HCMI-CMDC-0018,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),60.50848177464335,High
+HCMI-CMDC-0018,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),60.50848177464335,High
+HCMI-CMDC-0018,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),60.50848177464335,High
+HCMI-CMDC-0018,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),60.50848177464335,High
+HCMI-CMDC-0018,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),60.50848177464335,High
+HCMI-CMDC-0018,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),60.50848177464335,High
+HCMI-CMDC-0018,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),60.50848177464335,High
+HCMI-CMDC-0018,PTEN,Everolimus (Afinitor),mTOR / AKT inhibitor,FDA Approved (Everolimus),60.50848177464335,High
+HCMI-CMDC-0018,PTEN,Temsirolimus,mTOR / AKT inhibitor,FDA Approved (Everolimus),60.50848177464335,High
+HCMI-CMDC-0018,PTEN,Ipatasertib,mTOR / AKT inhibitor,FDA Approved (Everolimus),60.50848177464335,High
+HCMI-CMDC-0019,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),33.10770427999659,Low
+HCMI-CMDC-0019,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),33.10770427999659,Low
+HCMI-CMDC-0019,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),33.10770427999659,Low
+HCMI-CMDC-0019,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),33.10770427999659,Low
+HCMI-CMDC-0019,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),33.10770427999659,Low
+HCMI-CMDC-0019,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),33.10770427999659,Low
+HCMI-CMDC-0019,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),33.10770427999659,Low
+HCMI-CMDC-0020,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),30.927031508439363,Low
+HCMI-CMDC-0020,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),30.927031508439363,Low
+HCMI-CMDC-0020,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),30.927031508439363,Low
+HCMI-CMDC-0022,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),51.28784046511217,High
+HCMI-CMDC-0022,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),51.28784046511217,High
+HCMI-CMDC-0022,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),51.28784046511217,High
+HCMI-CMDC-0022,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),51.28784046511217,High
+HCMI-CMDC-0022,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),51.28784046511217,High
+HCMI-CMDC-0022,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),51.28784046511217,High
+HCMI-CMDC-0022,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),51.28784046511217,High
+HCMI-CMDC-0022,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),51.28784046511217,High
+HCMI-CMDC-0022,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),51.28784046511217,High
+HCMI-CMDC-0022,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),51.28784046511217,High
+HCMI-CMDC-0022,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),51.28784046511217,High
+HCMI-CMDC-0022,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,51.28784046511217,High
+HCMI-CMDC-0022,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,51.28784046511217,High
+HCMI-CMDC-0022,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,51.28784046511217,High
+HCMI-CMDC-0022,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,51.28784046511217,High
+HCMI-CMDC-0023,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),49.64390442168113,Medium
+HCMI-CMDC-0023,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),49.64390442168113,Medium
+HCMI-CMDC-0023,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),49.64390442168113,Medium
+HCMI-CMDC-0023,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),49.64390442168113,Medium
+HCMI-CMDC-0023,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,49.64390442168113,Medium
+HCMI-CMDC-0023,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,49.64390442168113,Medium
+HCMI-CMDC-0023,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,49.64390442168113,Medium
+HCMI-CMDC-0023,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,49.64390442168113,Medium
+HCMI-CMDC-0023,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),49.64390442168113,Medium
+HCMI-CMDC-0023,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),49.64390442168113,Medium
+HCMI-CMDC-0023,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),49.64390442168113,Medium
+HCMI-CMDC-0023,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),49.64390442168113,Medium
+HCMI-CMDC-0023,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,49.64390442168113,Medium
+HCMI-CMDC-0023,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,49.64390442168113,Medium
+HCMI-CMDC-0023,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,49.64390442168113,Medium
+HCMI-CMDC-0024,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),58.81593850825745,High
+HCMI-CMDC-0024,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),58.81593850825745,High
+HCMI-CMDC-0024,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),58.81593850825745,High
+HCMI-CMDC-0024,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),58.81593850825745,High
+HCMI-CMDC-0024,BRAF,Vemurafenib (Zelboraf),BRAF inhibitor,FDA Approved,58.81593850825745,High
+HCMI-CMDC-0024,BRAF,Dabrafenib (Tafinlar),BRAF inhibitor,FDA Approved,58.81593850825745,High
+HCMI-CMDC-0024,BRAF,Encorafenib,BRAF inhibitor,FDA Approved,58.81593850825745,High
+HCMI-CMDC-0024,PTEN,Everolimus (Afinitor),mTOR / AKT inhibitor,FDA Approved (Everolimus),58.81593850825745,High
+HCMI-CMDC-0024,PTEN,Temsirolimus,mTOR / AKT inhibitor,FDA Approved (Everolimus),58.81593850825745,High
+HCMI-CMDC-0024,PTEN,Ipatasertib,mTOR / AKT inhibitor,FDA Approved (Everolimus),58.81593850825745,High
+HCMI-CMDC-0024,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),58.81593850825745,High
+HCMI-CMDC-0024,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),58.81593850825745,High
+HCMI-CMDC-0024,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),58.81593850825745,High
+HCMI-CMDC-0024,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),58.81593850825745,High
+HCMI-CMDC-0025,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),26.22030052147588,Low
+HCMI-CMDC-0025,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),26.22030052147588,Low
+HCMI-CMDC-0025,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),26.22030052147588,Low
+HCMI-CMDC-0025,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),26.22030052147588,Low
+HCMI-CMDC-0026,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),43.91358477268192,Medium
+HCMI-CMDC-0026,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),43.91358477268192,Medium
+HCMI-CMDC-0026,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),43.91358477268192,Medium
+HCMI-CMDC-0026,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),43.91358477268192,Medium
+HCMI-CMDC-0026,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),43.91358477268192,Medium
+HCMI-CMDC-0026,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),43.91358477268192,Medium
+HCMI-CMDC-0026,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),43.91358477268192,Medium
+HCMI-CMDC-0026,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),43.91358477268192,Medium
+HCMI-CMDC-0027,BRCA1,Olaparib (Lynparza),PARP inhibitor,FDA Approved,33.67800926733899,Low
+HCMI-CMDC-0027,BRCA1,Niraparib (Zejula),PARP inhibitor,FDA Approved,33.67800926733899,Low
+HCMI-CMDC-0027,BRCA1,Rucaparib (Rubraca),PARP inhibitor,FDA Approved,33.67800926733899,Low
+HCMI-CMDC-0028,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.77001236374855,Medium
+HCMI-CMDC-0028,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.77001236374855,Medium
+HCMI-CMDC-0028,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.77001236374855,Medium
+HCMI-CMDC-0028,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.77001236374855,Medium
+HCMI-CMDC-0028,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,47.77001236374855,Medium
+HCMI-CMDC-0028,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,47.77001236374855,Medium
+HCMI-CMDC-0028,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,47.77001236374855,Medium
+HCMI-CMDC-0030,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),31.552583724030757,Low
+HCMI-CMDC-0030,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),31.552583724030757,Low
+HCMI-CMDC-0030,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),31.552583724030757,Low
+HCMI-CMDC-0030,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),31.552583724030757,Low
+HCMI-CMDC-0031,PTEN,Everolimus (Afinitor),mTOR / AKT inhibitor,FDA Approved (Everolimus),30.075388302922267,Low
+HCMI-CMDC-0031,PTEN,Temsirolimus,mTOR / AKT inhibitor,FDA Approved (Everolimus),30.075388302922267,Low
+HCMI-CMDC-0031,PTEN,Ipatasertib,mTOR / AKT inhibitor,FDA Approved (Everolimus),30.075388302922267,Low
+HCMI-CMDC-0031,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,30.075388302922267,Low
+HCMI-CMDC-0031,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,30.075388302922267,Low
+HCMI-CMDC-0031,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,30.075388302922267,Low
+HCMI-CMDC-0032,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),34.65085374618417,Low
+HCMI-CMDC-0032,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),34.65085374618417,Low
+HCMI-CMDC-0032,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),34.65085374618417,Low
+HCMI-CMDC-0032,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),34.65085374618417,Low
+HCMI-CMDC-0034,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,34.47538608506092,Low
+HCMI-CMDC-0034,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,34.47538608506092,Low
+HCMI-CMDC-0034,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,34.47538608506092,Low
+HCMI-CMDC-0034,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,34.47538608506092,Low
+HCMI-CMDC-0034,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,34.47538608506092,Low
+HCMI-CMDC-0034,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,34.47538608506092,Low
+HCMI-CMDC-0034,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,34.47538608506092,Low
+HCMI-CMDC-0035,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),63.42554797588642,High
+HCMI-CMDC-0035,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),63.42554797588642,High
+HCMI-CMDC-0035,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),63.42554797588642,High
+HCMI-CMDC-0035,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),63.42554797588642,High
+HCMI-CMDC-0035,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),63.42554797588642,High
+HCMI-CMDC-0035,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),63.42554797588642,High
+HCMI-CMDC-0035,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),63.42554797588642,High
+HCMI-CMDC-0035,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),63.42554797588642,High
+HCMI-CMDC-0035,BRAF,Vemurafenib (Zelboraf),BRAF inhibitor,FDA Approved,63.42554797588642,High
+HCMI-CMDC-0035,BRAF,Dabrafenib (Tafinlar),BRAF inhibitor,FDA Approved,63.42554797588642,High
+HCMI-CMDC-0035,BRAF,Encorafenib,BRAF inhibitor,FDA Approved,63.42554797588642,High
+HCMI-CMDC-0036,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),46.36547441403579,Medium
+HCMI-CMDC-0036,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),46.36547441403579,Medium
+HCMI-CMDC-0036,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),46.36547441403579,Medium
+HCMI-CMDC-0036,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),46.36547441403579,Medium
+HCMI-CMDC-0036,BRCA1,Olaparib (Lynparza),PARP inhibitor,FDA Approved,46.36547441403579,Medium
+HCMI-CMDC-0036,BRCA1,Niraparib (Zejula),PARP inhibitor,FDA Approved,46.36547441403579,Medium
+HCMI-CMDC-0036,BRCA1,Rucaparib (Rubraca),PARP inhibitor,FDA Approved,46.36547441403579,Medium
+HCMI-CMDC-0036,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),46.36547441403579,Medium
+HCMI-CMDC-0036,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),46.36547441403579,Medium
+HCMI-CMDC-0036,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),46.36547441403579,Medium
+HCMI-CMDC-0036,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),46.36547441403579,Medium
+HCMI-CMDC-0037,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),39.81527660108952,Medium
+HCMI-CMDC-0037,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),39.81527660108952,Medium
+HCMI-CMDC-0037,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),39.81527660108952,Medium
+HCMI-CMDC-0037,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),39.81527660108952,Medium
+HCMI-CMDC-0039,PTEN,Everolimus (Afinitor),mTOR / AKT inhibitor,FDA Approved (Everolimus),29.38901176761233,Low
+HCMI-CMDC-0039,PTEN,Temsirolimus,mTOR / AKT inhibitor,FDA Approved (Everolimus),29.38901176761233,Low
+HCMI-CMDC-0039,PTEN,Ipatasertib,mTOR / AKT inhibitor,FDA Approved (Everolimus),29.38901176761233,Low
+HCMI-CMDC-0040,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),52.596800783232496,High
+HCMI-CMDC-0040,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),52.596800783232496,High
+HCMI-CMDC-0040,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),52.596800783232496,High
+HCMI-CMDC-0040,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,52.596800783232496,High
+HCMI-CMDC-0040,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,52.596800783232496,High
+HCMI-CMDC-0040,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,52.596800783232496,High
+HCMI-CMDC-0040,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,52.596800783232496,High
+HCMI-CMDC-0040,BRCA1,Olaparib (Lynparza),PARP inhibitor,FDA Approved,52.596800783232496,High
+HCMI-CMDC-0040,BRCA1,Niraparib (Zejula),PARP inhibitor,FDA Approved,52.596800783232496,High
+HCMI-CMDC-0040,BRCA1,Rucaparib (Rubraca),PARP inhibitor,FDA Approved,52.596800783232496,High
+HCMI-CMDC-0042,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),49.72742063506777,Medium
+HCMI-CMDC-0042,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),49.72742063506777,Medium
+HCMI-CMDC-0042,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),49.72742063506777,Medium
+HCMI-CMDC-0042,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),49.72742063506777,Medium
+HCMI-CMDC-0042,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),49.72742063506777,Medium
+HCMI-CMDC-0042,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),49.72742063506777,Medium
+HCMI-CMDC-0042,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),49.72742063506777,Medium
+HCMI-CMDC-0042,BRAF,Vemurafenib (Zelboraf),BRAF inhibitor,FDA Approved,49.72742063506777,Medium
+HCMI-CMDC-0042,BRAF,Dabrafenib (Tafinlar),BRAF inhibitor,FDA Approved,49.72742063506777,Medium
+HCMI-CMDC-0042,BRAF,Encorafenib,BRAF inhibitor,FDA Approved,49.72742063506777,Medium
+HCMI-CMDC-0042,BRCA1,Olaparib (Lynparza),PARP inhibitor,FDA Approved,49.72742063506777,Medium
+HCMI-CMDC-0042,BRCA1,Niraparib (Zejula),PARP inhibitor,FDA Approved,49.72742063506777,Medium
+HCMI-CMDC-0042,BRCA1,Rucaparib (Rubraca),PARP inhibitor,FDA Approved,49.72742063506777,Medium
+HCMI-CMDC-0043,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,38.33285489677419,Medium
+HCMI-CMDC-0043,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,38.33285489677419,Medium
+HCMI-CMDC-0043,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,38.33285489677419,Medium
+HCMI-CMDC-0044,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),34.999441551121954,Low
+HCMI-CMDC-0044,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),34.999441551121954,Low
+HCMI-CMDC-0044,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),34.999441551121954,Low
+HCMI-CMDC-0044,BRAF,Vemurafenib (Zelboraf),BRAF inhibitor,FDA Approved,34.999441551121954,Low
+HCMI-CMDC-0044,BRAF,Dabrafenib (Tafinlar),BRAF inhibitor,FDA Approved,34.999441551121954,Low
+HCMI-CMDC-0044,BRAF,Encorafenib,BRAF inhibitor,FDA Approved,34.999441551121954,Low
+HCMI-CMDC-0045,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),55.35098879872122,High
+HCMI-CMDC-0045,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),55.35098879872122,High
+HCMI-CMDC-0045,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),55.35098879872122,High
+HCMI-CMDC-0045,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),55.35098879872122,High
+HCMI-CMDC-0045,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),55.35098879872122,High
+HCMI-CMDC-0045,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),55.35098879872122,High
+HCMI-CMDC-0045,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),55.35098879872122,High
+HCMI-CMDC-0045,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,55.35098879872122,High
+HCMI-CMDC-0045,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,55.35098879872122,High
+HCMI-CMDC-0045,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,55.35098879872122,High
+HCMI-CMDC-0045,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,55.35098879872122,High
+HCMI-CMDC-0045,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,55.35098879872122,High
+HCMI-CMDC-0045,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,55.35098879872122,High
+HCMI-CMDC-0045,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,55.35098879872122,High
+HCMI-CMDC-0046,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),41.02219114148805,Medium
+HCMI-CMDC-0046,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),41.02219114148805,Medium
+HCMI-CMDC-0046,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),41.02219114148805,Medium
+HCMI-CMDC-0046,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),41.02219114148805,Medium
+HCMI-CMDC-0046,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,41.02219114148805,Medium
+HCMI-CMDC-0046,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,41.02219114148805,Medium
+HCMI-CMDC-0046,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,41.02219114148805,Medium
+HCMI-CMDC-0047,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),48.09639297685311,Medium
+HCMI-CMDC-0047,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),48.09639297685311,Medium
+HCMI-CMDC-0047,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),48.09639297685311,Medium
+HCMI-CMDC-0047,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),48.09639297685311,Medium
+HCMI-CMDC-0047,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),48.09639297685311,Medium
+HCMI-CMDC-0047,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),48.09639297685311,Medium
+HCMI-CMDC-0047,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),48.09639297685311,Medium
+HCMI-CMDC-0047,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),48.09639297685311,Medium
+HCMI-CMDC-0047,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),48.09639297685311,Medium
+HCMI-CMDC-0047,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),48.09639297685311,Medium
+HCMI-CMDC-0047,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),48.09639297685311,Medium
+HCMI-CMDC-0048,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),37.580409804821215,Medium
+HCMI-CMDC-0048,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),37.580409804821215,Medium
+HCMI-CMDC-0048,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),37.580409804821215,Medium
+HCMI-CMDC-0048,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),37.580409804821215,Medium
+HCMI-CMDC-0048,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),37.580409804821215,Medium
+HCMI-CMDC-0048,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),37.580409804821215,Medium
+HCMI-CMDC-0048,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),37.580409804821215,Medium
+HCMI-CMDC-0049,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),31.08556461627309,Low
+HCMI-CMDC-0049,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),31.08556461627309,Low
+HCMI-CMDC-0049,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),31.08556461627309,Low
+HCMI-CMDC-0049,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),31.08556461627309,Low
+HCMI-CMDC-0050,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.27508000702535,Medium
+HCMI-CMDC-0050,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.27508000702535,Medium
+HCMI-CMDC-0050,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.27508000702535,Medium
+HCMI-CMDC-0050,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.27508000702535,Medium
+HCMI-CMDC-0050,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),47.27508000702535,Medium
+HCMI-CMDC-0050,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),47.27508000702535,Medium
+HCMI-CMDC-0050,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),47.27508000702535,Medium
+HCMI-CMDC-0050,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),47.27508000702535,Medium
+HCMI-CMDC-0050,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),47.27508000702535,Medium
+HCMI-CMDC-0050,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),47.27508000702535,Medium
+HCMI-CMDC-0050,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),47.27508000702535,Medium
+HCMI-CMDC-0051,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),51.08050330309514,High
+HCMI-CMDC-0051,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),51.08050330309514,High
+HCMI-CMDC-0051,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),51.08050330309514,High
+HCMI-CMDC-0051,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),51.08050330309514,High
+HCMI-CMDC-0051,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),51.08050330309514,High
+HCMI-CMDC-0051,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),51.08050330309514,High
+HCMI-CMDC-0051,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),51.08050330309514,High
+HCMI-CMDC-0051,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,51.08050330309514,High
+HCMI-CMDC-0051,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,51.08050330309514,High
+HCMI-CMDC-0051,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,51.08050330309514,High
+HCMI-CMDC-0051,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,51.08050330309514,High
+HCMI-CMDC-0051,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,51.08050330309514,High
+HCMI-CMDC-0051,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,51.08050330309514,High
+HCMI-CMDC-0051,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,51.08050330309514,High
+HCMI-CMDC-0052,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),42.574244003807344,Medium
+HCMI-CMDC-0052,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),42.574244003807344,Medium
+HCMI-CMDC-0052,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),42.574244003807344,Medium
+HCMI-CMDC-0052,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),42.574244003807344,Medium
+HCMI-CMDC-0052,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,42.574244003807344,Medium
+HCMI-CMDC-0052,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,42.574244003807344,Medium
+HCMI-CMDC-0052,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,42.574244003807344,Medium
+HCMI-CMDC-0053,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,41.26494529915098,Medium
+HCMI-CMDC-0053,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,41.26494529915098,Medium
+HCMI-CMDC-0053,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,41.26494529915098,Medium
+HCMI-CMDC-0053,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,41.26494529915098,Medium
+HCMI-CMDC-0053,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),41.26494529915098,Medium
+HCMI-CMDC-0053,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),41.26494529915098,Medium
+HCMI-CMDC-0053,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),41.26494529915098,Medium
+HCMI-CMDC-0053,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),41.26494529915098,Medium
+HCMI-CMDC-0054,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),38.09770738809552,Medium
+HCMI-CMDC-0054,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),38.09770738809552,Medium
+HCMI-CMDC-0054,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),38.09770738809552,Medium
+HCMI-CMDC-0054,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),38.09770738809552,Medium
+HCMI-CMDC-0054,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,38.09770738809552,Medium
+HCMI-CMDC-0054,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,38.09770738809552,Medium
+HCMI-CMDC-0054,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,38.09770738809552,Medium
+HCMI-CMDC-0055,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),34.963833213949435,Low
+HCMI-CMDC-0055,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),34.963833213949435,Low
+HCMI-CMDC-0055,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),34.963833213949435,Low
+HCMI-CMDC-0055,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),34.963833213949435,Low
+HCMI-CMDC-0055,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,34.963833213949435,Low
+HCMI-CMDC-0055,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,34.963833213949435,Low
+HCMI-CMDC-0055,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,34.963833213949435,Low
+HCMI-CMDC-0056,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),31.312344741954668,Low
+HCMI-CMDC-0056,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),31.312344741954668,Low
+HCMI-CMDC-0056,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),31.312344741954668,Low
+HCMI-CMDC-0056,BRAF,Vemurafenib (Zelboraf),BRAF inhibitor,FDA Approved,31.312344741954668,Low
+HCMI-CMDC-0056,BRAF,Dabrafenib (Tafinlar),BRAF inhibitor,FDA Approved,31.312344741954668,Low
+HCMI-CMDC-0056,BRAF,Encorafenib,BRAF inhibitor,FDA Approved,31.312344741954668,Low
+HCMI-CMDC-0057,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),33.05272782035339,Low
+HCMI-CMDC-0057,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),33.05272782035339,Low
+HCMI-CMDC-0057,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),33.05272782035339,Low
+HCMI-CMDC-0057,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),33.05272782035339,Low
+HCMI-CMDC-0058,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),61.63000892846451,High
+HCMI-CMDC-0058,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),61.63000892846451,High
+HCMI-CMDC-0058,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),61.63000892846451,High
+HCMI-CMDC-0058,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),61.63000892846451,High
+HCMI-CMDC-0058,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),61.63000892846451,High
+HCMI-CMDC-0058,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),61.63000892846451,High
+HCMI-CMDC-0058,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),61.63000892846451,High
+HCMI-CMDC-0058,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,61.63000892846451,High
+HCMI-CMDC-0058,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,61.63000892846451,High
+HCMI-CMDC-0058,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,61.63000892846451,High
+HCMI-CMDC-0059,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),48.12980020799414,Medium
+HCMI-CMDC-0059,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),48.12980020799414,Medium
+HCMI-CMDC-0059,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),48.12980020799414,Medium
+HCMI-CMDC-0059,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),48.12980020799414,Medium
+HCMI-CMDC-0059,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),48.12980020799414,Medium
+HCMI-CMDC-0059,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),48.12980020799414,Medium
+HCMI-CMDC-0059,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),48.12980020799414,Medium
+HCMI-CMDC-0059,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),48.12980020799414,Medium
+HCMI-CMDC-0059,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,48.12980020799414,Medium
+HCMI-CMDC-0059,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,48.12980020799414,Medium
+HCMI-CMDC-0059,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,48.12980020799414,Medium
+HCMI-CMDC-0059,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,48.12980020799414,Medium
+HCMI-CMDC-0060,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),33.369279965209,Low
+HCMI-CMDC-0060,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),33.369279965209,Low
+HCMI-CMDC-0060,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),33.369279965209,Low
+HCMI-CMDC-0060,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),33.369279965209,Low
+HCMI-CMDC-0061,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),40.77472999366499,Medium
+HCMI-CMDC-0061,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),40.77472999366499,Medium
+HCMI-CMDC-0061,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),40.77472999366499,Medium
+HCMI-CMDC-0061,BRAF,Vemurafenib (Zelboraf),BRAF inhibitor,FDA Approved,40.77472999366499,Medium
+HCMI-CMDC-0061,BRAF,Dabrafenib (Tafinlar),BRAF inhibitor,FDA Approved,40.77472999366499,Medium
+HCMI-CMDC-0061,BRAF,Encorafenib,BRAF inhibitor,FDA Approved,40.77472999366499,Medium
+HCMI-CMDC-0062,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),54.452415863818,High
+HCMI-CMDC-0062,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),54.452415863818,High
+HCMI-CMDC-0062,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),54.452415863818,High
+HCMI-CMDC-0062,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),54.452415863818,High
+HCMI-CMDC-0062,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,54.452415863818,High
+HCMI-CMDC-0062,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,54.452415863818,High
+HCMI-CMDC-0062,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,54.452415863818,High
+HCMI-CMDC-0062,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,54.452415863818,High
+HCMI-CMDC-0066,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),55.85655597613798,High
+HCMI-CMDC-0066,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),55.85655597613798,High
+HCMI-CMDC-0066,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),55.85655597613798,High
+HCMI-CMDC-0066,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),55.85655597613798,High
+HCMI-CMDC-0066,BRAF,Vemurafenib (Zelboraf),BRAF inhibitor,FDA Approved,55.85655597613798,High
+HCMI-CMDC-0066,BRAF,Dabrafenib (Tafinlar),BRAF inhibitor,FDA Approved,55.85655597613798,High
+HCMI-CMDC-0066,BRAF,Encorafenib,BRAF inhibitor,FDA Approved,55.85655597613798,High
+HCMI-CMDC-0066,BRCA1,Olaparib (Lynparza),PARP inhibitor,FDA Approved,55.85655597613798,High
+HCMI-CMDC-0066,BRCA1,Niraparib (Zejula),PARP inhibitor,FDA Approved,55.85655597613798,High
+HCMI-CMDC-0066,BRCA1,Rucaparib (Rubraca),PARP inhibitor,FDA Approved,55.85655597613798,High
+HCMI-CMDC-0066,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,55.85655597613798,High
+HCMI-CMDC-0066,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,55.85655597613798,High
+HCMI-CMDC-0066,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,55.85655597613798,High
+HCMI-CMDC-0067,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),52.23116082868973,High
+HCMI-CMDC-0067,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),52.23116082868973,High
+HCMI-CMDC-0067,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),52.23116082868973,High
+HCMI-CMDC-0067,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),52.23116082868973,High
+HCMI-CMDC-0067,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),52.23116082868973,High
+HCMI-CMDC-0067,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),52.23116082868973,High
+HCMI-CMDC-0067,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),52.23116082868973,High
+HCMI-CMDC-0067,PTEN,Everolimus (Afinitor),mTOR / AKT inhibitor,FDA Approved (Everolimus),52.23116082868973,High
+HCMI-CMDC-0067,PTEN,Temsirolimus,mTOR / AKT inhibitor,FDA Approved (Everolimus),52.23116082868973,High
+HCMI-CMDC-0067,PTEN,Ipatasertib,mTOR / AKT inhibitor,FDA Approved (Everolimus),52.23116082868973,High
+HCMI-CMDC-0068,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.91624877920444,Medium
+HCMI-CMDC-0068,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.91624877920444,Medium
+HCMI-CMDC-0068,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.91624877920444,Medium
+HCMI-CMDC-0068,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.91624877920444,Medium
+HCMI-CMDC-0068,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,36.91624877920444,Medium
+HCMI-CMDC-0068,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,36.91624877920444,Medium
+HCMI-CMDC-0068,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,36.91624877920444,Medium
+HCMI-CMDC-0068,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,36.91624877920444,Medium
+HCMI-CMDC-0069,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),54.48982607138242,High
+HCMI-CMDC-0069,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),54.48982607138242,High
+HCMI-CMDC-0069,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),54.48982607138242,High
+HCMI-CMDC-0069,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),54.48982607138242,High
+HCMI-CMDC-0069,BRAF,Vemurafenib (Zelboraf),BRAF inhibitor,FDA Approved,54.48982607138242,High
+HCMI-CMDC-0069,BRAF,Dabrafenib (Tafinlar),BRAF inhibitor,FDA Approved,54.48982607138242,High
+HCMI-CMDC-0069,BRAF,Encorafenib,BRAF inhibitor,FDA Approved,54.48982607138242,High
+HCMI-CMDC-0069,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),54.48982607138242,High
+HCMI-CMDC-0069,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),54.48982607138242,High
+HCMI-CMDC-0069,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),54.48982607138242,High
+HCMI-CMDC-0069,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),54.48982607138242,High
+HCMI-CMDC-0070,PTEN,Everolimus (Afinitor),mTOR / AKT inhibitor,FDA Approved (Everolimus),27.14559975451489,Low
+HCMI-CMDC-0070,PTEN,Temsirolimus,mTOR / AKT inhibitor,FDA Approved (Everolimus),27.14559975451489,Low
+HCMI-CMDC-0070,PTEN,Ipatasertib,mTOR / AKT inhibitor,FDA Approved (Everolimus),27.14559975451489,Low
+HCMI-CMDC-0071,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),24.757419493049305,Low
+HCMI-CMDC-0071,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),24.757419493049305,Low
+HCMI-CMDC-0071,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),24.757419493049305,Low
+HCMI-CMDC-0071,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),24.757419493049305,Low
+HCMI-CMDC-0072,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),49.97387464031621,Medium
+HCMI-CMDC-0072,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),49.97387464031621,Medium
+HCMI-CMDC-0072,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),49.97387464031621,Medium
+HCMI-CMDC-0072,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),49.97387464031621,Medium
+HCMI-CMDC-0072,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),49.97387464031621,Medium
+HCMI-CMDC-0072,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),49.97387464031621,Medium
+HCMI-CMDC-0072,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),49.97387464031621,Medium
+HCMI-CMDC-0072,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,49.97387464031621,Medium
+HCMI-CMDC-0072,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,49.97387464031621,Medium
+HCMI-CMDC-0072,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,49.97387464031621,Medium
+HCMI-CMDC-0072,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,49.97387464031621,Medium
+HCMI-CMDC-0074,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.00368586129496,Medium
+HCMI-CMDC-0074,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.00368586129496,Medium
+HCMI-CMDC-0074,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.00368586129496,Medium
+HCMI-CMDC-0074,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.00368586129496,Medium
+HCMI-CMDC-0074,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),36.00368586129496,Medium
+HCMI-CMDC-0074,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),36.00368586129496,Medium
+HCMI-CMDC-0074,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),36.00368586129496,Medium
+HCMI-CMDC-0074,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),36.00368586129496,Medium
+HCMI-CMDC-0074,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),36.00368586129496,Medium
+HCMI-CMDC-0074,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),36.00368586129496,Medium
+HCMI-CMDC-0074,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),36.00368586129496,Medium
+HCMI-CMDC-0074,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),36.00368586129496,Medium
+HCMI-CMDC-0075,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),31.29149425193056,Low
+HCMI-CMDC-0075,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),31.29149425193056,Low
+HCMI-CMDC-0075,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),31.29149425193056,Low
+HCMI-CMDC-0076,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),34.664093950655186,Low
+HCMI-CMDC-0076,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),34.664093950655186,Low
+HCMI-CMDC-0076,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),34.664093950655186,Low
+HCMI-CMDC-0076,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),34.664093950655186,Low
+HCMI-CMDC-0077,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.77847780916426,Medium
+HCMI-CMDC-0077,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.77847780916426,Medium
+HCMI-CMDC-0077,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.77847780916426,Medium
+HCMI-CMDC-0077,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.77847780916426,Medium
+HCMI-CMDC-0077,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),36.77847780916426,Medium
+HCMI-CMDC-0077,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),36.77847780916426,Medium
+HCMI-CMDC-0077,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),36.77847780916426,Medium
+HCMI-CMDC-0078,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),44.40969099957509,Medium
+HCMI-CMDC-0078,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),44.40969099957509,Medium
+HCMI-CMDC-0078,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),44.40969099957509,Medium
+HCMI-CMDC-0078,BRAF,Vemurafenib (Zelboraf),BRAF inhibitor,FDA Approved,44.40969099957509,Medium
+HCMI-CMDC-0078,BRAF,Dabrafenib (Tafinlar),BRAF inhibitor,FDA Approved,44.40969099957509,Medium
+HCMI-CMDC-0078,BRAF,Encorafenib,BRAF inhibitor,FDA Approved,44.40969099957509,Medium
+HCMI-CMDC-0079,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.90996093150615,Medium
+HCMI-CMDC-0079,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.90996093150615,Medium
+HCMI-CMDC-0079,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.90996093150615,Medium
+HCMI-CMDC-0079,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.90996093150615,Medium
+HCMI-CMDC-0079,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),47.90996093150615,Medium
+HCMI-CMDC-0079,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),47.90996093150615,Medium
+HCMI-CMDC-0079,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),47.90996093150615,Medium
+HCMI-CMDC-0079,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),47.90996093150615,Medium
+HCMI-CMDC-0079,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,47.90996093150615,Medium
+HCMI-CMDC-0079,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,47.90996093150615,Medium
+HCMI-CMDC-0079,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,47.90996093150615,Medium
+HCMI-CMDC-0079,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,47.90996093150615,Medium
+HCMI-CMDC-0080,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),24.224048755161647,Low
+HCMI-CMDC-0080,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),24.224048755161647,Low
+HCMI-CMDC-0080,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),24.224048755161647,Low
+HCMI-CMDC-0081,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),35.05920881250166,Medium
+HCMI-CMDC-0081,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),35.05920881250166,Medium
+HCMI-CMDC-0081,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),35.05920881250166,Medium
+HCMI-CMDC-0081,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),35.05920881250166,Medium
+HCMI-CMDC-0081,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),35.05920881250166,Medium
+HCMI-CMDC-0081,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),35.05920881250166,Medium
+HCMI-CMDC-0081,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),35.05920881250166,Medium
+HCMI-CMDC-0081,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),35.05920881250166,Medium
+HCMI-CMDC-0082,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),39.589399101368855,Medium
+HCMI-CMDC-0082,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),39.589399101368855,Medium
+HCMI-CMDC-0082,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),39.589399101368855,Medium
+HCMI-CMDC-0082,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),39.589399101368855,Medium
+HCMI-CMDC-0082,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),39.589399101368855,Medium
+HCMI-CMDC-0082,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),39.589399101368855,Medium
+HCMI-CMDC-0082,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),39.589399101368855,Medium
+HCMI-CMDC-0083,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),40.781848462121474,Medium
+HCMI-CMDC-0083,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),40.781848462121474,Medium
+HCMI-CMDC-0083,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),40.781848462121474,Medium
+HCMI-CMDC-0083,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),40.781848462121474,Medium
+HCMI-CMDC-0083,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),40.781848462121474,Medium
+HCMI-CMDC-0083,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),40.781848462121474,Medium
+HCMI-CMDC-0083,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),40.781848462121474,Medium
+HCMI-CMDC-0084,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),25.79075817207189,Low
+HCMI-CMDC-0084,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),25.79075817207189,Low
+HCMI-CMDC-0084,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),25.79075817207189,Low
+HCMI-CMDC-0084,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),25.79075817207189,Low
+HCMI-CMDC-0085,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),33.03766900634121,Low
+HCMI-CMDC-0085,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),33.03766900634121,Low
+HCMI-CMDC-0085,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),33.03766900634121,Low
+HCMI-CMDC-0085,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),33.03766900634121,Low
+HCMI-CMDC-0085,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,33.03766900634121,Low
+HCMI-CMDC-0085,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,33.03766900634121,Low
+HCMI-CMDC-0085,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,33.03766900634121,Low
+HCMI-CMDC-0086,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),38.44531093960707,Medium
+HCMI-CMDC-0086,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),38.44531093960707,Medium
+HCMI-CMDC-0086,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),38.44531093960707,Medium
+HCMI-CMDC-0086,BRCA1,Olaparib (Lynparza),PARP inhibitor,FDA Approved,38.44531093960707,Medium
+HCMI-CMDC-0086,BRCA1,Niraparib (Zejula),PARP inhibitor,FDA Approved,38.44531093960707,Medium
+HCMI-CMDC-0086,BRCA1,Rucaparib (Rubraca),PARP inhibitor,FDA Approved,38.44531093960707,Medium
+HCMI-CMDC-0086,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,38.44531093960707,Medium
+HCMI-CMDC-0086,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,38.44531093960707,Medium
+HCMI-CMDC-0086,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,38.44531093960707,Medium
+HCMI-CMDC-0088,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),38.86305652667913,Medium
+HCMI-CMDC-0088,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),38.86305652667913,Medium
+HCMI-CMDC-0088,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),38.86305652667913,Medium
+HCMI-CMDC-0088,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),38.86305652667913,Medium
+HCMI-CMDC-0089,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),30.294821331094013,Low
+HCMI-CMDC-0089,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),30.294821331094013,Low
+HCMI-CMDC-0089,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),30.294821331094013,Low
+HCMI-CMDC-0090,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),36.830545122800864,Medium
+HCMI-CMDC-0090,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),36.830545122800864,Medium
+HCMI-CMDC-0090,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),36.830545122800864,Medium
+HCMI-CMDC-0090,PTEN,Everolimus (Afinitor),mTOR / AKT inhibitor,FDA Approved (Everolimus),36.830545122800864,Medium
+HCMI-CMDC-0090,PTEN,Temsirolimus,mTOR / AKT inhibitor,FDA Approved (Everolimus),36.830545122800864,Medium
+HCMI-CMDC-0090,PTEN,Ipatasertib,mTOR / AKT inhibitor,FDA Approved (Everolimus),36.830545122800864,Medium
+HCMI-CMDC-0090,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,36.830545122800864,Medium
+HCMI-CMDC-0090,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,36.830545122800864,Medium
+HCMI-CMDC-0090,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,36.830545122800864,Medium
+HCMI-CMDC-0091,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),38.57875529988455,Medium
+HCMI-CMDC-0091,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),38.57875529988455,Medium
+HCMI-CMDC-0091,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),38.57875529988455,Medium
+HCMI-CMDC-0091,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),38.57875529988455,Medium
+HCMI-CMDC-0091,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,38.57875529988455,Medium
+HCMI-CMDC-0091,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,38.57875529988455,Medium
+HCMI-CMDC-0091,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,38.57875529988455,Medium
+HCMI-CMDC-0094,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),50.744628627434615,High
+HCMI-CMDC-0094,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),50.744628627434615,High
+HCMI-CMDC-0094,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),50.744628627434615,High
+HCMI-CMDC-0094,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),50.744628627434615,High
+HCMI-CMDC-0094,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),50.744628627434615,High
+HCMI-CMDC-0094,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),50.744628627434615,High
+HCMI-CMDC-0094,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),50.744628627434615,High
+HCMI-CMDC-0094,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,50.744628627434615,High
+HCMI-CMDC-0094,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,50.744628627434615,High
+HCMI-CMDC-0094,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,50.744628627434615,High
+HCMI-CMDC-0095,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),50.207228248036856,High
+HCMI-CMDC-0095,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),50.207228248036856,High
+HCMI-CMDC-0095,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),50.207228248036856,High
+HCMI-CMDC-0095,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),50.207228248036856,High
+HCMI-CMDC-0095,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),50.207228248036856,High
+HCMI-CMDC-0095,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),50.207228248036856,High
+HCMI-CMDC-0095,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),50.207228248036856,High
+HCMI-CMDC-0095,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,50.207228248036856,High
+HCMI-CMDC-0095,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,50.207228248036856,High
+HCMI-CMDC-0095,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,50.207228248036856,High
+HCMI-CMDC-0095,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,50.207228248036856,High
+HCMI-CMDC-0095,BRCA1,Olaparib (Lynparza),PARP inhibitor,FDA Approved,50.207228248036856,High
+HCMI-CMDC-0095,BRCA1,Niraparib (Zejula),PARP inhibitor,FDA Approved,50.207228248036856,High
+HCMI-CMDC-0095,BRCA1,Rucaparib (Rubraca),PARP inhibitor,FDA Approved,50.207228248036856,High
+HCMI-CMDC-0096,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),51.44945900643506,High
+HCMI-CMDC-0096,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),51.44945900643506,High
+HCMI-CMDC-0096,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),51.44945900643506,High
+HCMI-CMDC-0096,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),51.44945900643506,High
+HCMI-CMDC-0096,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,51.44945900643506,High
+HCMI-CMDC-0096,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,51.44945900643506,High
+HCMI-CMDC-0096,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,51.44945900643506,High
+HCMI-CMDC-0096,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,51.44945900643506,High
+HCMI-CMDC-0096,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,51.44945900643506,High
+HCMI-CMDC-0096,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,51.44945900643506,High
+HCMI-CMDC-0096,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,51.44945900643506,High
+HCMI-CMDC-0098,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),57.195729002446384,High
+HCMI-CMDC-0098,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),57.195729002446384,High
+HCMI-CMDC-0098,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),57.195729002446384,High
+HCMI-CMDC-0098,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),57.195729002446384,High
+HCMI-CMDC-0098,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),57.195729002446384,High
+HCMI-CMDC-0098,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),57.195729002446384,High
+HCMI-CMDC-0098,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),57.195729002446384,High
+HCMI-CMDC-0098,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),57.195729002446384,High
+HCMI-CMDC-0098,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),57.195729002446384,High
+HCMI-CMDC-0098,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),57.195729002446384,High
+HCMI-CMDC-0098,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),57.195729002446384,High
+HCMI-CMDC-0099,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),34.249306466818055,Low
+HCMI-CMDC-0099,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),34.249306466818055,Low
+HCMI-CMDC-0099,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),34.249306466818055,Low
+HCMI-CMDC-0099,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),34.249306466818055,Low
+HCMI-CMDC-0099,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),34.249306466818055,Low
+HCMI-CMDC-0099,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),34.249306466818055,Low
+HCMI-CMDC-0099,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),34.249306466818055,Low
+HCMI-CMDC-0100,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),49.784119914454415,Medium
+HCMI-CMDC-0100,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),49.784119914454415,Medium
+HCMI-CMDC-0100,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),49.784119914454415,Medium
+HCMI-CMDC-0100,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),49.784119914454415,Medium
+HCMI-CMDC-0100,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),49.784119914454415,Medium
+HCMI-CMDC-0100,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),49.784119914454415,Medium
+HCMI-CMDC-0100,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),49.784119914454415,Medium
+HCMI-CMDC-0100,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),49.784119914454415,Medium
+HCMI-CMDC-0100,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,49.784119914454415,Medium
+HCMI-CMDC-0100,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,49.784119914454415,Medium
+HCMI-CMDC-0100,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,49.784119914454415,Medium
+HCMI-CMDC-0100,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,49.784119914454415,Medium
+HCMI-CMDC-0100,PTEN,Everolimus (Afinitor),mTOR / AKT inhibitor,FDA Approved (Everolimus),49.784119914454415,Medium
+HCMI-CMDC-0100,PTEN,Temsirolimus,mTOR / AKT inhibitor,FDA Approved (Everolimus),49.784119914454415,Medium
+HCMI-CMDC-0100,PTEN,Ipatasertib,mTOR / AKT inhibitor,FDA Approved (Everolimus),49.784119914454415,Medium
+HCMI-CMDC-0101,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),33.959526520227655,Low
+HCMI-CMDC-0101,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),33.959526520227655,Low
+HCMI-CMDC-0101,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),33.959526520227655,Low
+HCMI-CMDC-0101,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),33.959526520227655,Low
+HCMI-CMDC-0102,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),46.50046220118468,Medium
+HCMI-CMDC-0102,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),46.50046220118468,Medium
+HCMI-CMDC-0102,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),46.50046220118468,Medium
+HCMI-CMDC-0102,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),46.50046220118468,Medium
+HCMI-CMDC-0102,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),46.50046220118468,Medium
+HCMI-CMDC-0102,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),46.50046220118468,Medium
+HCMI-CMDC-0102,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),46.50046220118468,Medium
+HCMI-CMDC-0102,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),46.50046220118468,Medium
+HCMI-CMDC-0102,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),46.50046220118468,Medium
+HCMI-CMDC-0102,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),46.50046220118468,Medium
+HCMI-CMDC-0102,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),46.50046220118468,Medium
+HCMI-CMDC-0102,PTEN,Everolimus (Afinitor),mTOR / AKT inhibitor,FDA Approved (Everolimus),46.50046220118468,Medium
+HCMI-CMDC-0102,PTEN,Temsirolimus,mTOR / AKT inhibitor,FDA Approved (Everolimus),46.50046220118468,Medium
+HCMI-CMDC-0102,PTEN,Ipatasertib,mTOR / AKT inhibitor,FDA Approved (Everolimus),46.50046220118468,Medium
+HCMI-CMDC-0103,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),43.638227781691896,Medium
+HCMI-CMDC-0103,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),43.638227781691896,Medium
+HCMI-CMDC-0103,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),43.638227781691896,Medium
+HCMI-CMDC-0103,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),43.638227781691896,Medium
+HCMI-CMDC-0103,PTEN,Everolimus (Afinitor),mTOR / AKT inhibitor,FDA Approved (Everolimus),43.638227781691896,Medium
+HCMI-CMDC-0103,PTEN,Temsirolimus,mTOR / AKT inhibitor,FDA Approved (Everolimus),43.638227781691896,Medium
+HCMI-CMDC-0103,PTEN,Ipatasertib,mTOR / AKT inhibitor,FDA Approved (Everolimus),43.638227781691896,Medium
+HCMI-CMDC-0104,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),59.62937507435841,High
+HCMI-CMDC-0104,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),59.62937507435841,High
+HCMI-CMDC-0104,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),59.62937507435841,High
+HCMI-CMDC-0104,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),59.62937507435841,High
+HCMI-CMDC-0104,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),59.62937507435841,High
+HCMI-CMDC-0104,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),59.62937507435841,High
+HCMI-CMDC-0104,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),59.62937507435841,High
+HCMI-CMDC-0104,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),59.62937507435841,High
+HCMI-CMDC-0104,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),59.62937507435841,High
+HCMI-CMDC-0104,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),59.62937507435841,High
+HCMI-CMDC-0104,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),59.62937507435841,High
+HCMI-CMDC-0106,BRCA1,Olaparib (Lynparza),PARP inhibitor,FDA Approved,31.59290865626267,Low
+HCMI-CMDC-0106,BRCA1,Niraparib (Zejula),PARP inhibitor,FDA Approved,31.59290865626267,Low
+HCMI-CMDC-0106,BRCA1,Rucaparib (Rubraca),PARP inhibitor,FDA Approved,31.59290865626267,Low
+HCMI-CMDC-0106,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),31.59290865626267,Low
+HCMI-CMDC-0106,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),31.59290865626267,Low
+HCMI-CMDC-0106,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),31.59290865626267,Low
+HCMI-CMDC-0106,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),31.59290865626267,Low
+HCMI-CMDC-0107,BRAF,Vemurafenib (Zelboraf),BRAF inhibitor,FDA Approved,30.431089912745527,Low
+HCMI-CMDC-0107,BRAF,Dabrafenib (Tafinlar),BRAF inhibitor,FDA Approved,30.431089912745527,Low
+HCMI-CMDC-0107,BRAF,Encorafenib,BRAF inhibitor,FDA Approved,30.431089912745527,Low
+HCMI-CMDC-0108,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),35.80241209606174,Medium
+HCMI-CMDC-0108,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),35.80241209606174,Medium
+HCMI-CMDC-0108,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),35.80241209606174,Medium
+HCMI-CMDC-0108,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),35.80241209606174,Medium
+HCMI-CMDC-0108,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,35.80241209606174,Medium
+HCMI-CMDC-0108,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,35.80241209606174,Medium
+HCMI-CMDC-0108,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,35.80241209606174,Medium
+HCMI-CMDC-0108,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,35.80241209606174,Medium
+HCMI-CMDC-0108,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,35.80241209606174,Medium
+HCMI-CMDC-0108,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,35.80241209606174,Medium
+HCMI-CMDC-0108,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,35.80241209606174,Medium
+HCMI-CMDC-0110,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.63908203923749,Medium
+HCMI-CMDC-0110,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.63908203923749,Medium
+HCMI-CMDC-0110,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.63908203923749,Medium
+HCMI-CMDC-0110,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.63908203923749,Medium
+HCMI-CMDC-0110,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,47.63908203923749,Medium
+HCMI-CMDC-0110,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,47.63908203923749,Medium
+HCMI-CMDC-0110,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,47.63908203923749,Medium
+HCMI-CMDC-0110,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,47.63908203923749,Medium
+HCMI-CMDC-0111,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.9881990215488,Medium
+HCMI-CMDC-0111,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.9881990215488,Medium
+HCMI-CMDC-0111,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.9881990215488,Medium
+HCMI-CMDC-0111,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.9881990215488,Medium
+HCMI-CMDC-0111,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),36.9881990215488,Medium
+HCMI-CMDC-0111,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),36.9881990215488,Medium
+HCMI-CMDC-0111,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),36.9881990215488,Medium
+HCMI-CMDC-0111,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),36.9881990215488,Medium
+HCMI-CMDC-0112,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),53.07736674629623,High
+HCMI-CMDC-0112,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),53.07736674629623,High
+HCMI-CMDC-0112,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),53.07736674629623,High
+HCMI-CMDC-0112,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,53.07736674629623,High
+HCMI-CMDC-0112,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,53.07736674629623,High
+HCMI-CMDC-0112,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,53.07736674629623,High
+HCMI-CMDC-0112,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,53.07736674629623,High
+HCMI-CMDC-0112,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),53.07736674629623,High
+HCMI-CMDC-0112,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),53.07736674629623,High
+HCMI-CMDC-0112,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),53.07736674629623,High
+HCMI-CMDC-0112,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),53.07736674629623,High
+HCMI-CMDC-0113,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),27.309262898807734,Low
+HCMI-CMDC-0113,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),27.309262898807734,Low
+HCMI-CMDC-0113,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),27.309262898807734,Low
+HCMI-CMDC-0113,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),27.309262898807734,Low
+HCMI-CMDC-0113,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,27.309262898807734,Low
+HCMI-CMDC-0113,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,27.309262898807734,Low
+HCMI-CMDC-0113,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,27.309262898807734,Low
+HCMI-CMDC-0114,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),46.43911023090352,Medium
+HCMI-CMDC-0114,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),46.43911023090352,Medium
+HCMI-CMDC-0114,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),46.43911023090352,Medium
+HCMI-CMDC-0114,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,46.43911023090352,Medium
+HCMI-CMDC-0114,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,46.43911023090352,Medium
+HCMI-CMDC-0114,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,46.43911023090352,Medium
+HCMI-CMDC-0114,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,46.43911023090352,Medium
+HCMI-CMDC-0114,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,46.43911023090352,Medium
+HCMI-CMDC-0114,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,46.43911023090352,Medium
+HCMI-CMDC-0114,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,46.43911023090352,Medium
+HCMI-CMDC-0115,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,38.57794847609824,Medium
+HCMI-CMDC-0115,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,38.57794847609824,Medium
+HCMI-CMDC-0115,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,38.57794847609824,Medium
+HCMI-CMDC-0115,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,38.57794847609824,Medium
+HCMI-CMDC-0115,BRAF,Vemurafenib (Zelboraf),BRAF inhibitor,FDA Approved,38.57794847609824,Medium
+HCMI-CMDC-0115,BRAF,Dabrafenib (Tafinlar),BRAF inhibitor,FDA Approved,38.57794847609824,Medium
+HCMI-CMDC-0115,BRAF,Encorafenib,BRAF inhibitor,FDA Approved,38.57794847609824,Medium
+HCMI-CMDC-0116,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),35.31473463588519,Medium
+HCMI-CMDC-0116,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),35.31473463588519,Medium
+HCMI-CMDC-0116,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),35.31473463588519,Medium
+HCMI-CMDC-0116,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),35.31473463588519,Medium
+HCMI-CMDC-0116,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),35.31473463588519,Medium
+HCMI-CMDC-0116,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),35.31473463588519,Medium
+HCMI-CMDC-0116,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),35.31473463588519,Medium
+HCMI-CMDC-0117,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),57.70566610710472,High
+HCMI-CMDC-0117,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),57.70566610710472,High
+HCMI-CMDC-0117,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),57.70566610710472,High
+HCMI-CMDC-0117,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),57.70566610710472,High
+HCMI-CMDC-0117,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,57.70566610710472,High
+HCMI-CMDC-0117,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,57.70566610710472,High
+HCMI-CMDC-0117,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,57.70566610710472,High
+HCMI-CMDC-0117,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,57.70566610710472,High
+HCMI-CMDC-0117,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),57.70566610710472,High
+HCMI-CMDC-0117,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),57.70566610710472,High
+HCMI-CMDC-0117,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),57.70566610710472,High
+HCMI-CMDC-0117,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),57.70566610710472,High
+HCMI-CMDC-0118,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),24.53366129507933,Low
+HCMI-CMDC-0118,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),24.53366129507933,Low
+HCMI-CMDC-0118,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),24.53366129507933,Low
+HCMI-CMDC-0118,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),24.53366129507933,Low
+HCMI-CMDC-0120,PTEN,Everolimus (Afinitor),mTOR / AKT inhibitor,FDA Approved (Everolimus),27.054203055210756,Low
+HCMI-CMDC-0120,PTEN,Temsirolimus,mTOR / AKT inhibitor,FDA Approved (Everolimus),27.054203055210756,Low
+HCMI-CMDC-0120,PTEN,Ipatasertib,mTOR / AKT inhibitor,FDA Approved (Everolimus),27.054203055210756,Low
+HCMI-CMDC-0121,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),33.317590127090966,Low
+HCMI-CMDC-0121,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),33.317590127090966,Low
+HCMI-CMDC-0121,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),33.317590127090966,Low
+HCMI-CMDC-0121,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),33.317590127090966,Low
+HCMI-CMDC-0122,BRAF,Vemurafenib (Zelboraf),BRAF inhibitor,FDA Approved,42.64257153964547,Medium
+HCMI-CMDC-0122,BRAF,Dabrafenib (Tafinlar),BRAF inhibitor,FDA Approved,42.64257153964547,Medium
+HCMI-CMDC-0122,BRAF,Encorafenib,BRAF inhibitor,FDA Approved,42.64257153964547,Medium
+HCMI-CMDC-0122,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),42.64257153964547,Medium
+HCMI-CMDC-0122,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),42.64257153964547,Medium
+HCMI-CMDC-0122,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),42.64257153964547,Medium
+HCMI-CMDC-0122,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),42.64257153964547,Medium
+HCMI-CMDC-0124,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),45.14436769949448,Medium
+HCMI-CMDC-0124,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),45.14436769949448,Medium
+HCMI-CMDC-0124,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),45.14436769949448,Medium
+HCMI-CMDC-0124,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),45.14436769949448,Medium
+HCMI-CMDC-0124,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,45.14436769949448,Medium
+HCMI-CMDC-0124,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,45.14436769949448,Medium
+HCMI-CMDC-0124,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,45.14436769949448,Medium
+HCMI-CMDC-0124,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,45.14436769949448,Medium
+HCMI-CMDC-0124,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,45.14436769949448,Medium
+HCMI-CMDC-0124,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,45.14436769949448,Medium
+HCMI-CMDC-0124,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,45.14436769949448,Medium
+HCMI-CMDC-0125,PTEN,Everolimus (Afinitor),mTOR / AKT inhibitor,FDA Approved (Everolimus),49.38081545316727,Medium
+HCMI-CMDC-0125,PTEN,Temsirolimus,mTOR / AKT inhibitor,FDA Approved (Everolimus),49.38081545316727,Medium
+HCMI-CMDC-0125,PTEN,Ipatasertib,mTOR / AKT inhibitor,FDA Approved (Everolimus),49.38081545316727,Medium
+HCMI-CMDC-0125,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),49.38081545316727,Medium
+HCMI-CMDC-0125,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),49.38081545316727,Medium
+HCMI-CMDC-0125,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),49.38081545316727,Medium
+HCMI-CMDC-0125,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),49.38081545316727,Medium
+HCMI-CMDC-0127,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),29.433924784512943,Low
+HCMI-CMDC-0127,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),29.433924784512943,Low
+HCMI-CMDC-0127,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),29.433924784512943,Low
+HCMI-CMDC-0127,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),29.433924784512943,Low
+HCMI-CMDC-0127,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),29.433924784512943,Low
+HCMI-CMDC-0127,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),29.433924784512943,Low
+HCMI-CMDC-0127,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),29.433924784512943,Low
+HCMI-CMDC-0129,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),35.65343149955864,Medium
+HCMI-CMDC-0129,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),35.65343149955864,Medium
+HCMI-CMDC-0129,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),35.65343149955864,Medium
+HCMI-CMDC-0129,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,35.65343149955864,Medium
+HCMI-CMDC-0129,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,35.65343149955864,Medium
+HCMI-CMDC-0129,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,35.65343149955864,Medium
+HCMI-CMDC-0130,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.04896871774169,Medium
+HCMI-CMDC-0130,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.04896871774169,Medium
+HCMI-CMDC-0130,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.04896871774169,Medium
+HCMI-CMDC-0130,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),47.04896871774169,Medium
+HCMI-CMDC-0130,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),47.04896871774169,Medium
+HCMI-CMDC-0130,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),47.04896871774169,Medium
+HCMI-CMDC-0130,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),47.04896871774169,Medium
+HCMI-CMDC-0130,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),47.04896871774169,Medium
+HCMI-CMDC-0131,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),40.51700310307392,Medium
+HCMI-CMDC-0131,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),40.51700310307392,Medium
+HCMI-CMDC-0131,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),40.51700310307392,Medium
+HCMI-CMDC-0131,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),40.51700310307392,Medium
+HCMI-CMDC-0132,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),37.77020343555418,Medium
+HCMI-CMDC-0132,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),37.77020343555418,Medium
+HCMI-CMDC-0132,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),37.77020343555418,Medium
+HCMI-CMDC-0132,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),37.77020343555418,Medium
+HCMI-CMDC-0132,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,37.77020343555418,Medium
+HCMI-CMDC-0132,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,37.77020343555418,Medium
+HCMI-CMDC-0132,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,37.77020343555418,Medium
+HCMI-CMDC-0132,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,37.77020343555418,Medium
+HCMI-CMDC-0133,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),52.47547564095933,High
+HCMI-CMDC-0133,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),52.47547564095933,High
+HCMI-CMDC-0133,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),52.47547564095933,High
+HCMI-CMDC-0133,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),52.47547564095933,High
+HCMI-CMDC-0133,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),52.47547564095933,High
+HCMI-CMDC-0133,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),52.47547564095933,High
+HCMI-CMDC-0133,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),52.47547564095933,High
+HCMI-CMDC-0133,BRAF,Vemurafenib (Zelboraf),BRAF inhibitor,FDA Approved,52.47547564095933,High
+HCMI-CMDC-0133,BRAF,Dabrafenib (Tafinlar),BRAF inhibitor,FDA Approved,52.47547564095933,High
+HCMI-CMDC-0133,BRAF,Encorafenib,BRAF inhibitor,FDA Approved,52.47547564095933,High
+HCMI-CMDC-0134,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),55.34852565813822,High
+HCMI-CMDC-0134,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),55.34852565813822,High
+HCMI-CMDC-0134,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),55.34852565813822,High
+HCMI-CMDC-0134,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),55.34852565813822,High
+HCMI-CMDC-0134,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),55.34852565813822,High
+HCMI-CMDC-0134,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),55.34852565813822,High
+HCMI-CMDC-0134,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),55.34852565813822,High
+HCMI-CMDC-0134,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,55.34852565813822,High
+HCMI-CMDC-0134,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,55.34852565813822,High
+HCMI-CMDC-0134,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,55.34852565813822,High
+HCMI-CMDC-0135,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.61608611014931,Medium
+HCMI-CMDC-0135,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.61608611014931,Medium
+HCMI-CMDC-0135,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.61608611014931,Medium
+HCMI-CMDC-0135,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.61608611014931,Medium
+HCMI-CMDC-0135,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),42.61608611014931,Medium
+HCMI-CMDC-0135,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),42.61608611014931,Medium
+HCMI-CMDC-0135,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),42.61608611014931,Medium
+HCMI-CMDC-0136,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),40.22905270420735,Medium
+HCMI-CMDC-0136,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),40.22905270420735,Medium
+HCMI-CMDC-0136,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),40.22905270420735,Medium
+HCMI-CMDC-0136,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),40.22905270420735,Medium
+HCMI-CMDC-0137,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,27.372741606482144,Low
+HCMI-CMDC-0137,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,27.372741606482144,Low
+HCMI-CMDC-0137,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,27.372741606482144,Low
+HCMI-CMDC-0138,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),29.062021099239672,Low
+HCMI-CMDC-0138,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),29.062021099239672,Low
+HCMI-CMDC-0138,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),29.062021099239672,Low
+HCMI-CMDC-0138,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),29.062021099239672,Low
+HCMI-CMDC-0139,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),54.6562478124865,High
+HCMI-CMDC-0139,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),54.6562478124865,High
+HCMI-CMDC-0139,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),54.6562478124865,High
+HCMI-CMDC-0139,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),54.6562478124865,High
+HCMI-CMDC-0139,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),54.6562478124865,High
+HCMI-CMDC-0139,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),54.6562478124865,High
+HCMI-CMDC-0139,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),54.6562478124865,High
+HCMI-CMDC-0139,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),54.6562478124865,High
+HCMI-CMDC-0139,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),54.6562478124865,High
+HCMI-CMDC-0139,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),54.6562478124865,High
+HCMI-CMDC-0139,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),54.6562478124865,High
+HCMI-CMDC-0139,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),54.6562478124865,High
+HCMI-CMDC-0139,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),54.6562478124865,High
+HCMI-CMDC-0139,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),54.6562478124865,High
+HCMI-CMDC-0139,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),54.6562478124865,High
+HCMI-CMDC-0140,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.92007090181882,Medium
+HCMI-CMDC-0140,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.92007090181882,Medium
+HCMI-CMDC-0140,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.92007090181882,Medium
+HCMI-CMDC-0140,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.92007090181882,Medium
+HCMI-CMDC-0140,BRCA1,Olaparib (Lynparza),PARP inhibitor,FDA Approved,42.92007090181882,Medium
+HCMI-CMDC-0140,BRCA1,Niraparib (Zejula),PARP inhibitor,FDA Approved,42.92007090181882,Medium
+HCMI-CMDC-0140,BRCA1,Rucaparib (Rubraca),PARP inhibitor,FDA Approved,42.92007090181882,Medium
+HCMI-CMDC-0141,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),33.42073820644121,Low
+HCMI-CMDC-0141,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),33.42073820644121,Low
+HCMI-CMDC-0141,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),33.42073820644121,Low
+HCMI-CMDC-0141,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),33.42073820644121,Low
+HCMI-CMDC-0141,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,33.42073820644121,Low
+HCMI-CMDC-0141,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,33.42073820644121,Low
+HCMI-CMDC-0141,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,33.42073820644121,Low
+HCMI-CMDC-0142,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),58.88644036676277,High
+HCMI-CMDC-0142,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),58.88644036676277,High
+HCMI-CMDC-0142,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),58.88644036676277,High
+HCMI-CMDC-0142,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),58.88644036676277,High
+HCMI-CMDC-0142,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),58.88644036676277,High
+HCMI-CMDC-0142,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),58.88644036676277,High
+HCMI-CMDC-0142,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),58.88644036676277,High
+HCMI-CMDC-0142,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),58.88644036676277,High
+HCMI-CMDC-0142,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),58.88644036676277,High
+HCMI-CMDC-0142,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),58.88644036676277,High
+HCMI-CMDC-0142,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),58.88644036676277,High
+HCMI-CMDC-0142,PTEN,Everolimus (Afinitor),mTOR / AKT inhibitor,FDA Approved (Everolimus),58.88644036676277,High
+HCMI-CMDC-0142,PTEN,Temsirolimus,mTOR / AKT inhibitor,FDA Approved (Everolimus),58.88644036676277,High
+HCMI-CMDC-0142,PTEN,Ipatasertib,mTOR / AKT inhibitor,FDA Approved (Everolimus),58.88644036676277,High
+HCMI-CMDC-0142,BRCA1,Olaparib (Lynparza),PARP inhibitor,FDA Approved,58.88644036676277,High
+HCMI-CMDC-0142,BRCA1,Niraparib (Zejula),PARP inhibitor,FDA Approved,58.88644036676277,High
+HCMI-CMDC-0142,BRCA1,Rucaparib (Rubraca),PARP inhibitor,FDA Approved,58.88644036676277,High
+HCMI-CMDC-0144,PTEN,Everolimus (Afinitor),mTOR / AKT inhibitor,FDA Approved (Everolimus),21.06688450425897,Low
+HCMI-CMDC-0144,PTEN,Temsirolimus,mTOR / AKT inhibitor,FDA Approved (Everolimus),21.06688450425897,Low
+HCMI-CMDC-0144,PTEN,Ipatasertib,mTOR / AKT inhibitor,FDA Approved (Everolimus),21.06688450425897,Low
+HCMI-CMDC-0145,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),55.49524418826418,High
+HCMI-CMDC-0145,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),55.49524418826418,High
+HCMI-CMDC-0145,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),55.49524418826418,High
+HCMI-CMDC-0145,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),55.49524418826418,High
+HCMI-CMDC-0145,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),55.49524418826418,High
+HCMI-CMDC-0145,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),55.49524418826418,High
+HCMI-CMDC-0145,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),55.49524418826418,High
+HCMI-CMDC-0145,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),55.49524418826418,High
+HCMI-CMDC-0145,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),55.49524418826418,High
+HCMI-CMDC-0145,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),55.49524418826418,High
+HCMI-CMDC-0145,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),55.49524418826418,High
+HCMI-CMDC-0145,PTEN,Everolimus (Afinitor),mTOR / AKT inhibitor,FDA Approved (Everolimus),55.49524418826418,High
+HCMI-CMDC-0145,PTEN,Temsirolimus,mTOR / AKT inhibitor,FDA Approved (Everolimus),55.49524418826418,High
+HCMI-CMDC-0145,PTEN,Ipatasertib,mTOR / AKT inhibitor,FDA Approved (Everolimus),55.49524418826418,High
+HCMI-CMDC-0146,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.34488435685356,Medium
+HCMI-CMDC-0146,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.34488435685356,Medium
+HCMI-CMDC-0146,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.34488435685356,Medium
+HCMI-CMDC-0146,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.34488435685356,Medium
+HCMI-CMDC-0146,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),42.34488435685356,Medium
+HCMI-CMDC-0146,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),42.34488435685356,Medium
+HCMI-CMDC-0146,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),42.34488435685356,Medium
+HCMI-CMDC-0146,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,42.34488435685356,Medium
+HCMI-CMDC-0146,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,42.34488435685356,Medium
+HCMI-CMDC-0146,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,42.34488435685356,Medium
+HCMI-CMDC-0146,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,42.34488435685356,Medium
+HCMI-CMDC-0146,BRCA1,Olaparib (Lynparza),PARP inhibitor,FDA Approved,42.34488435685356,Medium
+HCMI-CMDC-0146,BRCA1,Niraparib (Zejula),PARP inhibitor,FDA Approved,42.34488435685356,Medium
+HCMI-CMDC-0146,BRCA1,Rucaparib (Rubraca),PARP inhibitor,FDA Approved,42.34488435685356,Medium
+HCMI-CMDC-0147,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),50.65677052689189,High
+HCMI-CMDC-0147,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),50.65677052689189,High
+HCMI-CMDC-0147,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),50.65677052689189,High
+HCMI-CMDC-0147,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),50.65677052689189,High
+HCMI-CMDC-0147,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),50.65677052689189,High
+HCMI-CMDC-0147,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),50.65677052689189,High
+HCMI-CMDC-0147,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),50.65677052689189,High
+HCMI-CMDC-0147,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),50.65677052689189,High
+HCMI-CMDC-0148,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),35.77073654837231,Medium
+HCMI-CMDC-0148,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),35.77073654837231,Medium
+HCMI-CMDC-0148,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),35.77073654837231,Medium
+HCMI-CMDC-0149,PTEN,Everolimus (Afinitor),mTOR / AKT inhibitor,FDA Approved (Everolimus),41.24480528594363,Medium
+HCMI-CMDC-0149,PTEN,Temsirolimus,mTOR / AKT inhibitor,FDA Approved (Everolimus),41.24480528594363,Medium
+HCMI-CMDC-0149,PTEN,Ipatasertib,mTOR / AKT inhibitor,FDA Approved (Everolimus),41.24480528594363,Medium
+HCMI-CMDC-0149,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),41.24480528594363,Medium
+HCMI-CMDC-0149,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),41.24480528594363,Medium
+HCMI-CMDC-0149,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),41.24480528594363,Medium
+HCMI-CMDC-0149,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),41.24480528594363,Medium
+HCMI-CMDC-0151,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),31.24890709606496,Low
+HCMI-CMDC-0151,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),31.24890709606496,Low
+HCMI-CMDC-0151,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),31.24890709606496,Low
+HCMI-CMDC-0151,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),31.24890709606496,Low
+HCMI-CMDC-0151,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,31.24890709606496,Low
+HCMI-CMDC-0151,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,31.24890709606496,Low
+HCMI-CMDC-0151,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,31.24890709606496,Low
+HCMI-CMDC-0152,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),55.75373471913616,High
+HCMI-CMDC-0152,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),55.75373471913616,High
+HCMI-CMDC-0152,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),55.75373471913616,High
+HCMI-CMDC-0152,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),55.75373471913616,High
+HCMI-CMDC-0152,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),55.75373471913616,High
+HCMI-CMDC-0152,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),55.75373471913616,High
+HCMI-CMDC-0152,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),55.75373471913616,High
+HCMI-CMDC-0152,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),55.75373471913616,High
+HCMI-CMDC-0152,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),55.75373471913616,High
+HCMI-CMDC-0152,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),55.75373471913616,High
+HCMI-CMDC-0152,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),55.75373471913616,High
+HCMI-CMDC-0153,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.850138569380384,Medium
+HCMI-CMDC-0153,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.850138569380384,Medium
+HCMI-CMDC-0153,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.850138569380384,Medium
+HCMI-CMDC-0153,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.850138569380384,Medium
+HCMI-CMDC-0153,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,36.850138569380384,Medium
+HCMI-CMDC-0153,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,36.850138569380384,Medium
+HCMI-CMDC-0153,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,36.850138569380384,Medium
+HCMI-CMDC-0154,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.953143153171055,Medium
+HCMI-CMDC-0154,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.953143153171055,Medium
+HCMI-CMDC-0154,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.953143153171055,Medium
+HCMI-CMDC-0154,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.953143153171055,Medium
+HCMI-CMDC-0154,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),42.953143153171055,Medium
+HCMI-CMDC-0154,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),42.953143153171055,Medium
+HCMI-CMDC-0154,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),42.953143153171055,Medium
+HCMI-CMDC-0154,BRCA1,Olaparib (Lynparza),PARP inhibitor,FDA Approved,42.953143153171055,Medium
+HCMI-CMDC-0154,BRCA1,Niraparib (Zejula),PARP inhibitor,FDA Approved,42.953143153171055,Medium
+HCMI-CMDC-0154,BRCA1,Rucaparib (Rubraca),PARP inhibitor,FDA Approved,42.953143153171055,Medium
+HCMI-CMDC-0154,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),42.953143153171055,Medium
+HCMI-CMDC-0154,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),42.953143153171055,Medium
+HCMI-CMDC-0154,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),42.953143153171055,Medium
+HCMI-CMDC-0154,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),42.953143153171055,Medium
+HCMI-CMDC-0154,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,42.953143153171055,Medium
+HCMI-CMDC-0154,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,42.953143153171055,Medium
+HCMI-CMDC-0154,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,42.953143153171055,Medium
+HCMI-CMDC-0155,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),50.36905541612505,High
+HCMI-CMDC-0155,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),50.36905541612505,High
+HCMI-CMDC-0155,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),50.36905541612505,High
+HCMI-CMDC-0155,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),50.36905541612505,High
+HCMI-CMDC-0155,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),50.36905541612505,High
+HCMI-CMDC-0155,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),50.36905541612505,High
+HCMI-CMDC-0155,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),50.36905541612505,High
+HCMI-CMDC-0155,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),50.36905541612505,High
+HCMI-CMDC-0155,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),50.36905541612505,High
+HCMI-CMDC-0155,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),50.36905541612505,High
+HCMI-CMDC-0155,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),50.36905541612505,High
+HCMI-CMDC-0155,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,50.36905541612505,High
+HCMI-CMDC-0155,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,50.36905541612505,High
+HCMI-CMDC-0155,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,50.36905541612505,High
+HCMI-CMDC-0156,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,23.45994014326844,Low
+HCMI-CMDC-0156,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,23.45994014326844,Low
+HCMI-CMDC-0156,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,23.45994014326844,Low
+HCMI-CMDC-0157,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),31.981132054484377,Low
+HCMI-CMDC-0157,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),31.981132054484377,Low
+HCMI-CMDC-0157,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),31.981132054484377,Low
+HCMI-CMDC-0157,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,31.981132054484377,Low
+HCMI-CMDC-0157,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,31.981132054484377,Low
+HCMI-CMDC-0157,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,31.981132054484377,Low
+HCMI-CMDC-0158,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),44.083167573425975,Medium
+HCMI-CMDC-0158,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),44.083167573425975,Medium
+HCMI-CMDC-0158,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),44.083167573425975,Medium
+HCMI-CMDC-0158,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),44.083167573425975,Medium
+HCMI-CMDC-0158,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),44.083167573425975,Medium
+HCMI-CMDC-0158,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),44.083167573425975,Medium
+HCMI-CMDC-0158,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),44.083167573425975,Medium
+HCMI-CMDC-0158,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),44.083167573425975,Medium
+HCMI-CMDC-0158,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),44.083167573425975,Medium
+HCMI-CMDC-0158,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),44.083167573425975,Medium
+HCMI-CMDC-0158,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),44.083167573425975,Medium
+HCMI-CMDC-0159,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),63.88752355387645,High
+HCMI-CMDC-0159,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),63.88752355387645,High
+HCMI-CMDC-0159,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),63.88752355387645,High
+HCMI-CMDC-0159,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),63.88752355387645,High
+HCMI-CMDC-0159,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),63.88752355387645,High
+HCMI-CMDC-0159,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),63.88752355387645,High
+HCMI-CMDC-0159,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),63.88752355387645,High
+HCMI-CMDC-0159,BRAF,Vemurafenib (Zelboraf),BRAF inhibitor,FDA Approved,63.88752355387645,High
+HCMI-CMDC-0159,BRAF,Dabrafenib (Tafinlar),BRAF inhibitor,FDA Approved,63.88752355387645,High
+HCMI-CMDC-0159,BRAF,Encorafenib,BRAF inhibitor,FDA Approved,63.88752355387645,High
+HCMI-CMDC-0159,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,63.88752355387645,High
+HCMI-CMDC-0159,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,63.88752355387645,High
+HCMI-CMDC-0159,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,63.88752355387645,High
+HCMI-CMDC-0160,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.2277536795616,Medium
+HCMI-CMDC-0160,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.2277536795616,Medium
+HCMI-CMDC-0160,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.2277536795616,Medium
+HCMI-CMDC-0160,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.2277536795616,Medium
+HCMI-CMDC-0160,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),42.2277536795616,Medium
+HCMI-CMDC-0160,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),42.2277536795616,Medium
+HCMI-CMDC-0160,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),42.2277536795616,Medium
+HCMI-CMDC-0160,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),42.2277536795616,Medium
+HCMI-CMDC-0161,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),32.8570120348889,Low
+HCMI-CMDC-0161,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),32.8570120348889,Low
+HCMI-CMDC-0161,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),32.8570120348889,Low
+HCMI-CMDC-0161,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),32.8570120348889,Low
+HCMI-CMDC-0161,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),32.8570120348889,Low
+HCMI-CMDC-0161,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),32.8570120348889,Low
+HCMI-CMDC-0161,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),32.8570120348889,Low
+HCMI-CMDC-0161,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),32.8570120348889,Low
+HCMI-CMDC-0161,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),32.8570120348889,Low
+HCMI-CMDC-0161,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),32.8570120348889,Low
+HCMI-CMDC-0161,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),32.8570120348889,Low
+HCMI-CMDC-0162,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),51.73232260521715,High
+HCMI-CMDC-0162,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),51.73232260521715,High
+HCMI-CMDC-0162,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),51.73232260521715,High
+HCMI-CMDC-0162,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),51.73232260521715,High
+HCMI-CMDC-0162,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),51.73232260521715,High
+HCMI-CMDC-0162,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),51.73232260521715,High
+HCMI-CMDC-0162,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),51.73232260521715,High
+HCMI-CMDC-0162,PTEN,Everolimus (Afinitor),mTOR / AKT inhibitor,FDA Approved (Everolimus),51.73232260521715,High
+HCMI-CMDC-0162,PTEN,Temsirolimus,mTOR / AKT inhibitor,FDA Approved (Everolimus),51.73232260521715,High
+HCMI-CMDC-0162,PTEN,Ipatasertib,mTOR / AKT inhibitor,FDA Approved (Everolimus),51.73232260521715,High
+HCMI-CMDC-0162,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),51.73232260521715,High
+HCMI-CMDC-0162,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),51.73232260521715,High
+HCMI-CMDC-0162,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),51.73232260521715,High
+HCMI-CMDC-0162,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),51.73232260521715,High
+HCMI-CMDC-0163,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),43.27402879696194,Medium
+HCMI-CMDC-0163,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),43.27402879696194,Medium
+HCMI-CMDC-0163,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),43.27402879696194,Medium
+HCMI-CMDC-0163,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),43.27402879696194,Medium
+HCMI-CMDC-0163,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),43.27402879696194,Medium
+HCMI-CMDC-0163,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),43.27402879696194,Medium
+HCMI-CMDC-0163,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),43.27402879696194,Medium
+HCMI-CMDC-0163,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),43.27402879696194,Medium
+HCMI-CMDC-0164,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),45.54868978714801,Medium
+HCMI-CMDC-0164,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),45.54868978714801,Medium
+HCMI-CMDC-0164,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),45.54868978714801,Medium
+HCMI-CMDC-0164,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),45.54868978714801,Medium
+HCMI-CMDC-0164,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),45.54868978714801,Medium
+HCMI-CMDC-0164,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),45.54868978714801,Medium
+HCMI-CMDC-0164,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),45.54868978714801,Medium
+HCMI-CMDC-0165,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.936981222643965,Medium
+HCMI-CMDC-0165,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.936981222643965,Medium
+HCMI-CMDC-0165,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.936981222643965,Medium
+HCMI-CMDC-0165,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.936981222643965,Medium
+HCMI-CMDC-0165,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),36.936981222643965,Medium
+HCMI-CMDC-0165,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),36.936981222643965,Medium
+HCMI-CMDC-0165,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),36.936981222643965,Medium
+HCMI-CMDC-0165,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),36.936981222643965,Medium
+HCMI-CMDC-0166,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),42.687815409638674,Medium
+HCMI-CMDC-0166,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),42.687815409638674,Medium
+HCMI-CMDC-0166,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),42.687815409638674,Medium
+HCMI-CMDC-0166,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,42.687815409638674,Medium
+HCMI-CMDC-0166,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,42.687815409638674,Medium
+HCMI-CMDC-0166,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,42.687815409638674,Medium
+HCMI-CMDC-0167,BRAF,Vemurafenib (Zelboraf),BRAF inhibitor,FDA Approved,23.7261825879916,Low
+HCMI-CMDC-0167,BRAF,Dabrafenib (Tafinlar),BRAF inhibitor,FDA Approved,23.7261825879916,Low
+HCMI-CMDC-0167,BRAF,Encorafenib,BRAF inhibitor,FDA Approved,23.7261825879916,Low
+HCMI-CMDC-0168,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,32.80714794136294,Low
+HCMI-CMDC-0168,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,32.80714794136294,Low
+HCMI-CMDC-0168,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,32.80714794136294,Low
+HCMI-CMDC-0168,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,32.80714794136294,Low
+HCMI-CMDC-0169,BRAF,Vemurafenib (Zelboraf),BRAF inhibitor,FDA Approved,34.45197765093528,Low
+HCMI-CMDC-0169,BRAF,Dabrafenib (Tafinlar),BRAF inhibitor,FDA Approved,34.45197765093528,Low
+HCMI-CMDC-0169,BRAF,Encorafenib,BRAF inhibitor,FDA Approved,34.45197765093528,Low
+HCMI-CMDC-0169,BRCA1,Olaparib (Lynparza),PARP inhibitor,FDA Approved,34.45197765093528,Low
+HCMI-CMDC-0169,BRCA1,Niraparib (Zejula),PARP inhibitor,FDA Approved,34.45197765093528,Low
+HCMI-CMDC-0169,BRCA1,Rucaparib (Rubraca),PARP inhibitor,FDA Approved,34.45197765093528,Low
+HCMI-CMDC-0170,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),45.126330583543535,Medium
+HCMI-CMDC-0170,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),45.126330583543535,Medium
+HCMI-CMDC-0170,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),45.126330583543535,Medium
+HCMI-CMDC-0170,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),45.126330583543535,Medium
+HCMI-CMDC-0170,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),45.126330583543535,Medium
+HCMI-CMDC-0170,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),45.126330583543535,Medium
+HCMI-CMDC-0170,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),45.126330583543535,Medium
+HCMI-CMDC-0170,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),45.126330583543535,Medium
+HCMI-CMDC-0170,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),45.126330583543535,Medium
+HCMI-CMDC-0170,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),45.126330583543535,Medium
+HCMI-CMDC-0170,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),45.126330583543535,Medium
+HCMI-CMDC-0171,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),36.90444276505223,Medium
+HCMI-CMDC-0171,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),36.90444276505223,Medium
+HCMI-CMDC-0171,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),36.90444276505223,Medium
+HCMI-CMDC-0171,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),36.90444276505223,Medium
+HCMI-CMDC-0171,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),36.90444276505223,Medium
+HCMI-CMDC-0171,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),36.90444276505223,Medium
+HCMI-CMDC-0171,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),36.90444276505223,Medium
+HCMI-CMDC-0172,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),26.170667304607008,Low
+HCMI-CMDC-0172,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),26.170667304607008,Low
+HCMI-CMDC-0172,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),26.170667304607008,Low
+HCMI-CMDC-0172,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),26.170667304607008,Low
+HCMI-CMDC-0173,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),45.71403699479674,Medium
+HCMI-CMDC-0173,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),45.71403699479674,Medium
+HCMI-CMDC-0173,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),45.71403699479674,Medium
+HCMI-CMDC-0173,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),45.71403699479674,Medium
+HCMI-CMDC-0173,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,45.71403699479674,Medium
+HCMI-CMDC-0173,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,45.71403699479674,Medium
+HCMI-CMDC-0173,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,45.71403699479674,Medium
+HCMI-CMDC-0173,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,45.71403699479674,Medium
+HCMI-CMDC-0173,CDKN2A,Palbociclib (Ibrance),CDK4/6 inhibitor,FDA Approved,45.71403699479674,Medium
+HCMI-CMDC-0173,CDKN2A,Ribociclib (Kisqali),CDK4/6 inhibitor,FDA Approved,45.71403699479674,Medium
+HCMI-CMDC-0173,CDKN2A,Abemaciclib,CDK4/6 inhibitor,FDA Approved,45.71403699479674,Medium
+HCMI-CMDC-0174,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),55.33202201898602,High
+HCMI-CMDC-0174,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),55.33202201898602,High
+HCMI-CMDC-0174,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),55.33202201898602,High
+HCMI-CMDC-0174,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),55.33202201898602,High
+HCMI-CMDC-0174,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),55.33202201898602,High
+HCMI-CMDC-0174,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),55.33202201898602,High
+HCMI-CMDC-0174,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),55.33202201898602,High
+HCMI-CMDC-0175,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.678110599045176,Medium
+HCMI-CMDC-0175,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.678110599045176,Medium
+HCMI-CMDC-0175,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.678110599045176,Medium
+HCMI-CMDC-0175,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),36.678110599045176,Medium
+HCMI-CMDC-0175,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),36.678110599045176,Medium
+HCMI-CMDC-0175,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),36.678110599045176,Medium
+HCMI-CMDC-0175,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),36.678110599045176,Medium
+HCMI-CMDC-0175,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),36.678110599045176,Medium
+HCMI-CMDC-0176,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),41.721995803745855,Medium
+HCMI-CMDC-0176,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),41.721995803745855,Medium
+HCMI-CMDC-0176,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),41.721995803745855,Medium
+HCMI-CMDC-0176,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),41.721995803745855,Medium
+HCMI-CMDC-0176,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),41.721995803745855,Medium
+HCMI-CMDC-0176,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),41.721995803745855,Medium
+HCMI-CMDC-0176,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),41.721995803745855,Medium
+HCMI-CMDC-0176,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),41.721995803745855,Medium
+HCMI-CMDC-0176,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),41.721995803745855,Medium
+HCMI-CMDC-0176,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),41.721995803745855,Medium
+HCMI-CMDC-0176,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),41.721995803745855,Medium
+HCMI-CMDC-0177,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),39.452652691097086,Medium
+HCMI-CMDC-0177,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),39.452652691097086,Medium
+HCMI-CMDC-0177,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),39.452652691097086,Medium
+HCMI-CMDC-0177,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),39.452652691097086,Medium
+HCMI-CMDC-0177,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),39.452652691097086,Medium
+HCMI-CMDC-0177,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),39.452652691097086,Medium
+HCMI-CMDC-0177,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),39.452652691097086,Medium
+HCMI-CMDC-0180,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),40.69641112868585,Medium
+HCMI-CMDC-0180,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),40.69641112868585,Medium
+HCMI-CMDC-0180,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),40.69641112868585,Medium
+HCMI-CMDC-0180,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),40.69641112868585,Medium
+HCMI-CMDC-0181,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),49.523088942406034,Medium
+HCMI-CMDC-0181,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),49.523088942406034,Medium
+HCMI-CMDC-0181,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),49.523088942406034,Medium
+HCMI-CMDC-0181,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),49.523088942406034,Medium
+HCMI-CMDC-0181,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),49.523088942406034,Medium
+HCMI-CMDC-0181,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),49.523088942406034,Medium
+HCMI-CMDC-0181,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),49.523088942406034,Medium
+HCMI-CMDC-0181,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),49.523088942406034,Medium
+HCMI-CMDC-0181,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),49.523088942406034,Medium
+HCMI-CMDC-0181,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),49.523088942406034,Medium
+HCMI-CMDC-0181,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),49.523088942406034,Medium
+HCMI-CMDC-0181,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),49.523088942406034,Medium
+HCMI-CMDC-0181,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),49.523088942406034,Medium
+HCMI-CMDC-0181,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),49.523088942406034,Medium
+HCMI-CMDC-0181,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),49.523088942406034,Medium
+HCMI-CMDC-0182,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,34.769967128585456,Low
+HCMI-CMDC-0182,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,34.769967128585456,Low
+HCMI-CMDC-0182,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,34.769967128585456,Low
+HCMI-CMDC-0182,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,34.769967128585456,Low
+HCMI-CMDC-0183,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),35.04440851417791,Medium
+HCMI-CMDC-0183,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),35.04440851417791,Medium
+HCMI-CMDC-0183,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),35.04440851417791,Medium
+HCMI-CMDC-0183,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),35.04440851417791,Medium
+HCMI-CMDC-0183,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),35.04440851417791,Medium
+HCMI-CMDC-0183,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),35.04440851417791,Medium
+HCMI-CMDC-0183,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),35.04440851417791,Medium
+HCMI-CMDC-0183,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),35.04440851417791,Medium
+HCMI-CMDC-0184,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),35.25040454411725,Medium
+HCMI-CMDC-0184,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),35.25040454411725,Medium
+HCMI-CMDC-0184,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),35.25040454411725,Medium
+HCMI-CMDC-0184,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),35.25040454411725,Medium
+HCMI-CMDC-0185,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),38.79432374742797,Medium
+HCMI-CMDC-0185,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),38.79432374742797,Medium
+HCMI-CMDC-0185,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),38.79432374742797,Medium
+HCMI-CMDC-0185,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),38.79432374742797,Medium
+HCMI-CMDC-0185,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,38.79432374742797,Medium
+HCMI-CMDC-0185,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,38.79432374742797,Medium
+HCMI-CMDC-0185,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,38.79432374742797,Medium
+HCMI-CMDC-0185,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,38.79432374742797,Medium
+HCMI-CMDC-0186,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),25.684999253960317,Low
+HCMI-CMDC-0186,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),25.684999253960317,Low
+HCMI-CMDC-0186,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),25.684999253960317,Low
+HCMI-CMDC-0186,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),25.684999253960317,Low
+HCMI-CMDC-0187,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),50.750819447288926,High
+HCMI-CMDC-0187,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),50.750819447288926,High
+HCMI-CMDC-0187,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),50.750819447288926,High
+HCMI-CMDC-0187,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),50.750819447288926,High
+HCMI-CMDC-0187,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,50.750819447288926,High
+HCMI-CMDC-0187,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,50.750819447288926,High
+HCMI-CMDC-0187,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,50.750819447288926,High
+HCMI-CMDC-0187,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,50.750819447288926,High
+HCMI-CMDC-0187,PTEN,Everolimus (Afinitor),mTOR / AKT inhibitor,FDA Approved (Everolimus),50.750819447288926,High
+HCMI-CMDC-0187,PTEN,Temsirolimus,mTOR / AKT inhibitor,FDA Approved (Everolimus),50.750819447288926,High
+HCMI-CMDC-0187,PTEN,Ipatasertib,mTOR / AKT inhibitor,FDA Approved (Everolimus),50.750819447288926,High
+HCMI-CMDC-0188,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,45.04090273100402,Medium
+HCMI-CMDC-0188,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,45.04090273100402,Medium
+HCMI-CMDC-0188,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,45.04090273100402,Medium
+HCMI-CMDC-0188,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,45.04090273100402,Medium
+HCMI-CMDC-0189,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),38.24638687012838,Medium
+HCMI-CMDC-0189,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),38.24638687012838,Medium
+HCMI-CMDC-0189,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),38.24638687012838,Medium
+HCMI-CMDC-0189,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),38.24638687012838,Medium
+HCMI-CMDC-0189,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),38.24638687012838,Medium
+HCMI-CMDC-0189,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),38.24638687012838,Medium
+HCMI-CMDC-0189,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),38.24638687012838,Medium
+HCMI-CMDC-0189,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),38.24638687012838,Medium
+HCMI-CMDC-0190,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),44.88748325336731,Medium
+HCMI-CMDC-0190,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),44.88748325336731,Medium
+HCMI-CMDC-0190,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),44.88748325336731,Medium
+HCMI-CMDC-0190,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),44.88748325336731,Medium
+HCMI-CMDC-0190,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),44.88748325336731,Medium
+HCMI-CMDC-0190,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),44.88748325336731,Medium
+HCMI-CMDC-0190,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),44.88748325336731,Medium
+HCMI-CMDC-0190,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),44.88748325336731,Medium
+HCMI-CMDC-0190,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),44.88748325336731,Medium
+HCMI-CMDC-0190,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),44.88748325336731,Medium
+HCMI-CMDC-0190,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),44.88748325336731,Medium
+HCMI-CMDC-0191,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),39.6865440598112,Medium
+HCMI-CMDC-0191,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),39.6865440598112,Medium
+HCMI-CMDC-0191,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),39.6865440598112,Medium
+HCMI-CMDC-0192,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.16244630274546,Medium
+HCMI-CMDC-0192,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.16244630274546,Medium
+HCMI-CMDC-0192,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.16244630274546,Medium
+HCMI-CMDC-0192,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),42.16244630274546,Medium
+HCMI-CMDC-0192,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),42.16244630274546,Medium
+HCMI-CMDC-0192,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),42.16244630274546,Medium
+HCMI-CMDC-0192,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),42.16244630274546,Medium
+HCMI-CMDC-0192,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),42.16244630274546,Medium
+HCMI-CMDC-0193,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),45.34711719230159,Medium
+HCMI-CMDC-0193,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),45.34711719230159,Medium
+HCMI-CMDC-0193,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),45.34711719230159,Medium
+HCMI-CMDC-0193,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),45.34711719230159,Medium
+HCMI-CMDC-0193,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),45.34711719230159,Medium
+HCMI-CMDC-0193,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),45.34711719230159,Medium
+HCMI-CMDC-0193,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),45.34711719230159,Medium
+HCMI-CMDC-0193,BRAF,Vemurafenib (Zelboraf),BRAF inhibitor,FDA Approved,45.34711719230159,Medium
+HCMI-CMDC-0193,BRAF,Dabrafenib (Tafinlar),BRAF inhibitor,FDA Approved,45.34711719230159,Medium
+HCMI-CMDC-0193,BRAF,Encorafenib,BRAF inhibitor,FDA Approved,45.34711719230159,Medium
+HCMI-CMDC-0195,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),38.95607225924796,Medium
+HCMI-CMDC-0195,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),38.95607225924796,Medium
+HCMI-CMDC-0195,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),38.95607225924796,Medium
+HCMI-CMDC-0195,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),38.95607225924796,Medium
+HCMI-CMDC-0195,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),38.95607225924796,Medium
+HCMI-CMDC-0195,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),38.95607225924796,Medium
+HCMI-CMDC-0195,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),38.95607225924796,Medium
+HCMI-CMDC-0195,BRCA1,Olaparib (Lynparza),PARP inhibitor,FDA Approved,38.95607225924796,Medium
+HCMI-CMDC-0195,BRCA1,Niraparib (Zejula),PARP inhibitor,FDA Approved,38.95607225924796,Medium
+HCMI-CMDC-0195,BRCA1,Rucaparib (Rubraca),PARP inhibitor,FDA Approved,38.95607225924796,Medium
+HCMI-CMDC-0196,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),39.19408601807725,Medium
+HCMI-CMDC-0196,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),39.19408601807725,Medium
+HCMI-CMDC-0196,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),39.19408601807725,Medium
+HCMI-CMDC-0196,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),39.19408601807725,Medium
+HCMI-CMDC-0197,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),53.03894953853764,High
+HCMI-CMDC-0197,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),53.03894953853764,High
+HCMI-CMDC-0197,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),53.03894953853764,High
+HCMI-CMDC-0197,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),53.03894953853764,High
+HCMI-CMDC-0197,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),53.03894953853764,High
+HCMI-CMDC-0197,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),53.03894953853764,High
+HCMI-CMDC-0197,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),53.03894953853764,High
+HCMI-CMDC-0197,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,53.03894953853764,High
+HCMI-CMDC-0197,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,53.03894953853764,High
+HCMI-CMDC-0197,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,53.03894953853764,High
+HCMI-CMDC-0197,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,53.03894953853764,High
+HCMI-CMDC-0198,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),35.33294838807042,Medium
+HCMI-CMDC-0198,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),35.33294838807042,Medium
+HCMI-CMDC-0198,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),35.33294838807042,Medium
+HCMI-CMDC-0198,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,35.33294838807042,Medium
+HCMI-CMDC-0198,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,35.33294838807042,Medium
+HCMI-CMDC-0198,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,35.33294838807042,Medium
+HCMI-CMDC-0198,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,35.33294838807042,Medium
+HCMI-CMDC-0199,MYC,JQ1,BET inhibitor,Clinical Trial (Phase I/II),27.45031283900011,Low
+HCMI-CMDC-0199,MYC,OTX-015,BET inhibitor,Clinical Trial (Phase I/II),27.45031283900011,Low
+HCMI-CMDC-0199,MYC,CPI-0610,BET inhibitor,Clinical Trial (Phase I/II),27.45031283900011,Low
+HCMI-CMDC-0199,MYC,GS-626510,BET inhibitor,Clinical Trial (Phase I/II),27.45031283900011,Low
+HCMI-CMDC-0200,TP53,APR-246,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),58.86213900651758,High
+HCMI-CMDC-0200,TP53,COTI-2,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),58.86213900651758,High
+HCMI-CMDC-0200,TP53,AZD1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),58.86213900651758,High
+HCMI-CMDC-0200,TP53,MK-1775,p53 reactivator / Wee1 inhibitor,Clinical Trial (Phase II/III),58.86213900651758,High
+HCMI-CMDC-0200,PIK3CA,Alpelisib (Piqray),PI3K alpha inhibitor,FDA Approved (Alpelisib),58.86213900651758,High
+HCMI-CMDC-0200,PIK3CA,Taselisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),58.86213900651758,High
+HCMI-CMDC-0200,PIK3CA,Buparlisib,PI3K alpha inhibitor,FDA Approved (Alpelisib),58.86213900651758,High
+HCMI-CMDC-0200,KRAS,Sotorasib (Lumakras),KRAS G12C inhibitor,FDA Approved (Sotorasib),58.86213900651758,High
+HCMI-CMDC-0200,KRAS,Adagrasib,KRAS G12C inhibitor,FDA Approved (Sotorasib),58.86213900651758,High
+HCMI-CMDC-0200,KRAS,MRTX849,KRAS G12C inhibitor,FDA Approved (Sotorasib),58.86213900651758,High
+HCMI-CMDC-0200,KRAS,JDQ443,KRAS G12C inhibitor,FDA Approved (Sotorasib),58.86213900651758,High
+HCMI-CMDC-0200,EGFR,Osimertinib (Tagrisso),EGFR tyrosine kinase inhibitor,FDA Approved,58.86213900651758,High
+HCMI-CMDC-0200,EGFR,Gefitinib (Iressa),EGFR tyrosine kinase inhibitor,FDA Approved,58.86213900651758,High
+HCMI-CMDC-0200,EGFR,Erlotinib (Tarceva),EGFR tyrosine kinase inhibitor,FDA Approved,58.86213900651758,High
+HCMI-CMDC-0200,EGFR,Afatinib,EGFR tyrosine kinase inhibitor,FDA Approved,58.86213900651758,High
