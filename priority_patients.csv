@@ -1,0 +1,11 @@
+sample_id,integrated_risk,risk_category,mutation_count,tp53_mutated,kras_mutated,egfr_mutated
+HCMI-CMDC-0159,63.88752355387645,Intermediate Risk,11,1,0,0
+HCMI-CMDC-0035,63.42554797588642,Intermediate Risk,9,1,1,0
+HCMI-CMDC-0058,61.63000892846451,Intermediate Risk,10,1,0,0
+HCMI-CMDC-0018,60.50848177464335,Intermediate Risk,10,1,0,0
+HCMI-CMDC-0104,59.62937507435841,Intermediate Risk,8,1,1,0
+HCMI-CMDC-0142,58.88644036676277,Intermediate Risk,9,1,1,0
+HCMI-CMDC-0200,58.86213900651758,Intermediate Risk,8,1,1,1
+HCMI-CMDC-0024,58.81593850825745,Intermediate Risk,10,0,1,0
+HCMI-CMDC-0117,57.70566610710472,Intermediate Risk,10,1,0,1
+HCMI-CMDC-0098,57.195729002446384,Intermediate Risk,9,1,1,0

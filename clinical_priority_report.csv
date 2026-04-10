@@ -1,0 +1,201 @@
+sample_id,integrated_risk,risk_category,genomic_risk,imaging_risk,mutation_count,tp53_mutated,kras_mutated,egfr_mutated,clinical_recommendation
+HCMI-CMDC-0001,24.160818042951004,Low Risk,10.0,45.4020451073775,2,0,0,0,Routine surveillance
+HCMI-CMDC-0002,44.033462307568634,Intermediate Risk,42.0,47.08365576892158,6,1,0,0,"Consider DNA repair targeting agents, Standard of care + close monitoring"
+HCMI-CMDC-0003,51.400065823536735,Intermediate Risk,57.0,43.00016455884186,9,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, Standard of care + close monitoring"
+HCMI-CMDC-0004,33.327392549366564,Low Risk,32.0,35.31848137341641,4,1,0,1,"Consider DNA repair targeting agents, EGFR TKI candidate, Routine surveillance"
+HCMI-CMDC-0005,38.68260534487678,Low Risk,36.0,42.70651336219194,6,1,0,0,"Consider DNA repair targeting agents, Routine surveillance"
+HCMI-CMDC-0006,40.5842609134396,Intermediate Risk,37.0,45.960652283599,5,1,0,0,"Consider DNA repair targeting agents, Standard of care + close monitoring"
+HCMI-CMDC-0007,24.861069162292853,Low Risk,16.0,38.15267290573213,2,0,0,1,"EGFR TKI candidate, Routine surveillance"
+HCMI-CMDC-0008,49.52265502422329,Intermediate Risk,43.0,59.30663756055822,5,1,0,0,"Consider DNA repair targeting agents, Standard of care + close monitoring"
+HCMI-CMDC-0009,26.458296938468862,Low Risk,21.0,34.64574234617215,3,1,0,0,"Consider DNA repair targeting agents, Routine surveillance"
+HCMI-CMDC-0010,47.76666009150591,Intermediate Risk,51.0,42.916650228764794,9,1,0,0,"Consider DNA repair targeting agents, Standard of care + close monitoring"
+HCMI-CMDC-0011,34.89883568042763,Low Risk,26.0,48.247089201069066,4,1,0,0,"Consider DNA repair targeting agents, High-grade morphology - aggressive features, Routine surveillance"
+HCMI-CMDC-0012,31.522763164393428,Low Risk,26.0,39.80690791098357,4,0,0,0,Routine surveillance
+HCMI-CMDC-0013,37.08199173381861,Low Risk,31.0,46.20497933454652,5,0,1,0,"KRAS inhibitor clinical trial eligible, High-grade morphology - aggressive features, Routine surveillance"
+HCMI-CMDC-0014,56.10628548427263,Intermediate Risk,57.0,54.76571371068159,9,1,0,0,"Consider DNA repair targeting agents, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0015,50.72892639731734,Intermediate Risk,53.0,47.32231599329336,7,0,1,0,"KRAS inhibitor clinical trial eligible, Standard of care + close monitoring"
+HCMI-CMDC-0016,41.34527724610835,Intermediate Risk,37.0,47.863193115270875,5,1,0,0,"Consider DNA repair targeting agents, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0017,32.42326634643718,Low Risk,26.0,42.05816586609295,4,0,1,0,"KRAS inhibitor clinical trial eligible, Routine surveillance"
+HCMI-CMDC-0018,60.50848177464335,Intermediate Risk,62.0,58.27120443660838,10,1,0,0,"Consider DNA repair targeting agents, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0019,33.10770427999659,Low Risk,27.0,42.26926069999147,3,0,1,0,"KRAS inhibitor clinical trial eligible, Routine surveillance"
+HCMI-CMDC-0020,30.927031508439363,Low Risk,26.0,38.31757877109841,4,0,0,0,Routine surveillance
+HCMI-CMDC-0021,20.825652931596856,Low Risk,10.0,37.064132328992144,2,0,0,0,Routine surveillance
+HCMI-CMDC-0022,51.28784046511217,Intermediate Risk,54.0,47.219601162780435,6,1,1,1,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, EGFR TKI candidate"
+HCMI-CMDC-0023,49.64390442168113,Intermediate Risk,47.0,53.60976105420281,7,0,1,1,"KRAS inhibitor clinical trial eligible, EGFR TKI candidate, Standard of care + close monitoring"
+HCMI-CMDC-0024,58.81593850825745,Intermediate Risk,62.0,54.039846270643636,10,0,1,0,"KRAS inhibitor clinical trial eligible, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0025,26.220300521475878,Low Risk,16.0,41.550751303689694,2,0,1,0,"KRAS inhibitor clinical trial eligible, High-grade morphology - aggressive features, Routine surveillance"
+HCMI-CMDC-0026,43.913584772681915,Intermediate Risk,42.0,46.783961931704795,6,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, Standard of care + close monitoring"
+HCMI-CMDC-0027,33.67800926733899,Low Risk,30.0,39.19502316834749,6,0,0,0,Routine surveillance
+HCMI-CMDC-0028,47.77001236374855,Intermediate Risk,46.0,50.42503090937139,8,1,0,0,"Consider DNA repair targeting agents, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0029,27.513246168239835,Low Risk,20.0,38.783115420599586,4,0,0,0,Routine surveillance
+HCMI-CMDC-0030,31.552583724030754,Low Risk,21.0,47.38145931007688,3,1,0,0,"Consider DNA repair targeting agents, Routine surveillance"
+HCMI-CMDC-0031,30.075388302922267,Low Risk,25.0,37.688470757305666,5,0,0,0,Routine surveillance
+HCMI-CMDC-0032,34.65085374618417,Low Risk,25.0,49.12713436546042,5,0,0,0,Routine surveillance
+HCMI-CMDC-0033,31.24219948563919,Low Risk,20.0,48.105498714097976,4,0,0,0,"High-grade morphology - aggressive features, Routine surveillance"
+HCMI-CMDC-0034,34.47538608506092,Low Risk,31.0,39.68846521265229,5,0,0,1,"EGFR TKI candidate, Routine surveillance"
+HCMI-CMDC-0035,63.42554797588642,Intermediate Risk,63.0,64.06386993971604,9,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, High-grade morphology - aggressive features"
+HCMI-CMDC-0036,46.36547441403579,Intermediate Risk,46.0,46.913686035089476,8,1,0,0,"Consider DNA repair targeting agents, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0037,39.81527660108952,Low Risk,31.0,53.038191502723805,5,1,0,0,"Consider DNA repair targeting agents, High proliferation rate - consider adjuvant therapy, Routine surveillance"
+HCMI-CMDC-0038,31.90226513067675,Low Risk,25.0,42.255662826691875,5,0,0,0,Routine surveillance
+HCMI-CMDC-0039,29.38901176761233,Low Risk,20.0,43.47252941903083,4,0,0,0,Routine surveillance
+HCMI-CMDC-0040,52.596800783232496,Intermediate Risk,52.0,53.49200195808123,8,0,0,1,"EGFR TKI candidate, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0041,35.794520718667144,Low Risk,30.0,44.48630179666786,6,0,0,0,Routine surveillance
+HCMI-CMDC-0042,49.72742063506777,Intermediate Risk,48.0,52.31855158766944,6,1,0,0,"Consider DNA repair targeting agents, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0043,38.33285489677419,Low Risk,35.0,43.33213724193546,7,0,0,0,Routine surveillance
+HCMI-CMDC-0044,34.999441551121954,Low Risk,27.0,46.99860387780489,3,0,0,0,Routine surveillance
+HCMI-CMDC-0045,55.35098879872122,Intermediate Risk,53.0,58.877471996803045,7,1,0,1,"Consider DNA repair targeting agents, EGFR TKI candidate, High-grade morphology - aggressive features"
+HCMI-CMDC-0046,41.02219114148805,Intermediate Risk,41.0,41.05547785372012,7,1,0,0,"Consider DNA repair targeting agents, Standard of care + close monitoring"
+HCMI-CMDC-0047,48.09639297685311,Intermediate Risk,47.0,49.74098244213276,7,1,0,0,"Consider DNA repair targeting agents, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0048,37.580409804821215,Low Risk,31.0,47.45102451205304,5,0,0,0,"High-grade morphology - aggressive features, Routine surveillance"
+HCMI-CMDC-0049,31.085564616273086,Low Risk,25.0,40.21391154068271,5,0,0,0,Routine surveillance
+HCMI-CMDC-0050,47.27508000702535,Intermediate Risk,43.0,53.68770001756337,5,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, Standard of care + close monitoring"
+HCMI-CMDC-0051,51.08050330309514,Intermediate Risk,53.0,48.20125825773786,7,1,0,1,"Consider DNA repair targeting agents, EGFR TKI candidate, Standard of care + close monitoring"
+HCMI-CMDC-0052,42.574244003807344,Intermediate Risk,40.0,46.435610009518356,8,0,0,0,Standard of care + close monitoring
+HCMI-CMDC-0053,41.26494529915098,Intermediate Risk,36.0,49.16236324787745,6,0,0,1,"EGFR TKI candidate, Standard of care + close monitoring"
+HCMI-CMDC-0054,38.097707388095515,Low Risk,31.0,48.74426847023879,5,1,0,0,"Consider DNA repair targeting agents, High proliferation rate - consider adjuvant therapy, Routine surveillance"
+HCMI-CMDC-0055,34.963833213949435,Low Risk,26.0,48.40958303487359,4,0,1,0,"KRAS inhibitor clinical trial eligible, Routine surveillance"
+HCMI-CMDC-0056,31.312344741954668,Low Risk,27.0,37.78086185488667,3,0,0,0,Routine surveillance
+HCMI-CMDC-0057,33.05272782035339,Low Risk,26.0,43.63181955088347,4,0,1,0,"KRAS inhibitor clinical trial eligible, Routine surveillance"
+HCMI-CMDC-0058,61.63000892846451,Intermediate Risk,62.0,61.075022321161285,10,1,0,0,"Consider DNA repair targeting agents, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0059,48.12980020799414,Intermediate Risk,48.0,48.324500519985335,6,1,1,1,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, EGFR TKI candidate"
+HCMI-CMDC-0060,33.369279965209,Low Risk,26.0,44.4231999130225,4,0,1,0,"KRAS inhibitor clinical trial eligible, High proliferation rate - consider adjuvant therapy, Routine surveillance"
+HCMI-CMDC-0061,40.77472999366499,Intermediate Risk,37.0,46.436824984162484,5,0,0,0,Standard of care + close monitoring
+HCMI-CMDC-0062,54.452415863818004,Intermediate Risk,57.0,50.631039659545024,9,1,0,1,"Consider DNA repair targeting agents, EGFR TKI candidate, Standard of care + close monitoring"
+HCMI-CMDC-0063,27.667378183833343,Low Risk,15.0,46.66844545958335,3,0,0,0,Routine surveillance
+HCMI-CMDC-0064,25.223691821063163,Low Risk,20.0,33.059229552657904,4,0,0,0,Routine surveillance
+HCMI-CMDC-0065,29.830605383728805,Low Risk,20.0,44.576513459322015,4,0,0,0,Routine surveillance
+HCMI-CMDC-0066,55.85655597613798,Intermediate Risk,57.0,54.141389940344965,9,1,0,0,"Consider DNA repair targeting agents, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0067,52.231160828689724,Intermediate Risk,52.0,52.5779020717243,8,1,0,0,"Consider DNA repair targeting agents, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0068,36.91624877920444,Low Risk,32.0,44.290621948011086,4,1,0,1,"Consider DNA repair targeting agents, EGFR TKI candidate, Routine surveillance"
+HCMI-CMDC-0069,54.489826071382424,Intermediate Risk,52.0,58.22456517845605,8,1,0,0,"Consider DNA repair targeting agents, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0070,27.14559975451489,Low Risk,20.0,37.86399938628722,4,0,0,0,Routine surveillance
+HCMI-CMDC-0071,24.757419493049305,Low Risk,16.0,37.893548732623266,2,1,0,0,"Consider DNA repair targeting agents, Routine surveillance"
+HCMI-CMDC-0072,49.97387464031621,Intermediate Risk,48.0,52.93468660079054,6,1,0,1,"Consider DNA repair targeting agents, EGFR TKI candidate, High-grade morphology - aggressive features"
+HCMI-CMDC-0073,18.16438742278828,Low Risk,10.0,30.410968556970698,2,0,0,0,Routine surveillance
+HCMI-CMDC-0074,36.00368586129496,Low Risk,32.0,42.00921465323741,4,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, Routine surveillance"
+HCMI-CMDC-0075,31.29149425193056,Low Risk,21.0,46.72873562982639,3,0,0,0,Routine surveillance
+HCMI-CMDC-0076,34.664093950655186,Low Risk,31.0,40.16023487663798,5,0,1,0,"KRAS inhibitor clinical trial eligible, Routine surveillance"
+HCMI-CMDC-0077,36.77847780916426,Low Risk,32.0,43.94619452291064,4,1,0,0,"Consider DNA repair targeting agents, Routine surveillance"
+HCMI-CMDC-0078,44.40969099957509,Intermediate Risk,37.0,55.52422749893772,5,0,0,0,"High proliferation rate - consider adjuvant therapy, Standard of care + close monitoring"
+HCMI-CMDC-0079,47.90996093150615,Intermediate Risk,43.0,55.27490232876538,5,1,1,1,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, EGFR TKI candidate"
+HCMI-CMDC-0080,24.224048755161647,Low Risk,16.0,36.56012188790411,2,0,0,0,Routine surveillance
+HCMI-CMDC-0081,35.05920881250166,Low Risk,26.0,48.64802203125415,4,1,0,0,"Consider DNA repair targeting agents, Routine surveillance"
+HCMI-CMDC-0082,39.589399101368855,Low Risk,32.0,50.97349775342214,4,1,0,0,"Consider DNA repair targeting agents, Routine surveillance"
+HCMI-CMDC-0083,40.781848462121474,Intermediate Risk,37.0,46.454621155303684,5,0,1,0,"KRAS inhibitor clinical trial eligible, Standard of care + close monitoring"
+HCMI-CMDC-0084,25.79075817207189,Low Risk,21.0,32.976895430179724,3,1,0,0,"Consider DNA repair targeting agents, Routine surveillance"
+HCMI-CMDC-0085,33.03766900634121,Low Risk,26.0,43.59417251585303,4,1,0,0,"Consider DNA repair targeting agents, Routine surveillance"
+HCMI-CMDC-0086,38.44531093960707,Low Risk,31.0,49.61327734901767,5,0,0,0,"High-grade morphology - aggressive features, Routine surveillance"
+HCMI-CMDC-0087,26.920583220299818,Low Risk,15.0,44.801458050749545,3,0,0,0,"High-grade morphology - aggressive features, Routine surveillance"
+HCMI-CMDC-0088,38.86305652667913,Low Risk,31.0,50.65764131669782,5,0,1,0,"KRAS inhibitor clinical trial eligible, High-grade morphology - aggressive features, Routine surveillance"
+HCMI-CMDC-0089,30.294821331094013,Low Risk,21.0,44.237053327735026,3,0,0,0,Routine surveillance
+HCMI-CMDC-0090,36.830545122800864,Low Risk,31.0,45.57636280700216,5,0,0,0,"High-grade morphology - aggressive features, Routine surveillance"
+HCMI-CMDC-0091,38.57875529988455,Low Risk,31.0,49.946888249711364,5,1,0,0,"Consider DNA repair targeting agents, High-grade morphology - aggressive features, Routine surveillance"
+HCMI-CMDC-0092,27.086608228955114,Low Risk,20.0,37.716520572387786,4,0,0,0,Routine surveillance
+HCMI-CMDC-0093,18.558715514577457,Low Risk,10.0,31.396788786443636,2,0,0,0,Routine surveillance
+HCMI-CMDC-0094,50.744628627434615,Intermediate Risk,51.0,50.36157156858654,9,0,0,0,"High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0095,50.207228248036856,Intermediate Risk,53.0,46.018070620092146,7,1,0,1,"Consider DNA repair targeting agents, EGFR TKI candidate, Standard of care + close monitoring"
+HCMI-CMDC-0096,51.44945900643506,Intermediate Risk,57.0,43.12364751608766,9,1,0,1,"Consider DNA repair targeting agents, EGFR TKI candidate, High-grade morphology - aggressive features"
+HCMI-CMDC-0097,24.220567481223142,Low Risk,15.0,38.051418703057855,3,0,0,0,Routine surveillance
+HCMI-CMDC-0098,57.195729002446384,Intermediate Risk,63.0,48.489322506115954,9,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, Standard of care + close monitoring"
+HCMI-CMDC-0099,34.249306466818055,Low Risk,26.0,46.62326616704514,4,0,0,0,"High-grade morphology - aggressive features, Routine surveillance"
+HCMI-CMDC-0100,49.784119914454415,Intermediate Risk,48.0,52.46029978613604,6,1,1,1,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, EGFR TKI candidate"
+HCMI-CMDC-0101,33.959526520227655,Low Risk,31.0,38.39881630056913,5,0,1,0,"KRAS inhibitor clinical trial eligible, Routine surveillance"
+HCMI-CMDC-0102,46.500462201184675,Intermediate Risk,48.0,44.2511555029617,6,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, Standard of care + close monitoring"
+HCMI-CMDC-0103,43.638227781691896,Intermediate Risk,36.0,55.095569454229754,6,1,0,0,"Consider DNA repair targeting agents, Standard of care + close monitoring"
+HCMI-CMDC-0104,59.62937507435841,Intermediate Risk,58.0,62.07343768589603,8,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, High proliferation rate - consider adjuvant therapy"
+HCMI-CMDC-0105,29.995480080400842,Low Risk,20.0,44.9887002010021,4,0,0,0,Routine surveillance
+HCMI-CMDC-0106,31.59290865626267,Low Risk,25.0,41.48227164065667,5,0,0,0,Routine surveillance
+HCMI-CMDC-0107,30.431089912745527,Low Risk,26.0,37.077724781863814,4,0,0,0,Routine surveillance
+HCMI-CMDC-0108,35.80241209606174,Low Risk,32.0,41.50603024015434,4,0,1,1,"KRAS inhibitor clinical trial eligible, EGFR TKI candidate, Routine surveillance"
+HCMI-CMDC-0109,38.95037495759374,Low Risk,35.0,44.87593739398435,7,0,0,0,Routine surveillance
+HCMI-CMDC-0110,47.63908203923749,Intermediate Risk,42.0,56.09770509809373,6,1,0,1,"Consider DNA repair targeting agents, EGFR TKI candidate, High-grade morphology - aggressive features"
+HCMI-CMDC-0111,36.9881990215488,Low Risk,37.0,36.97049755387201,5,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, Routine surveillance"
+HCMI-CMDC-0112,53.07736674629623,Intermediate Risk,57.0,47.19341686574058,9,0,0,1,"EGFR TKI candidate, Standard of care + close monitoring"
+HCMI-CMDC-0113,27.309262898807738,Low Risk,21.0,36.77315724701934,3,1,0,0,"Consider DNA repair targeting agents, Routine surveillance"
+HCMI-CMDC-0114,46.43911023090352,Intermediate Risk,42.0,53.097775577258794,6,0,0,1,"EGFR TKI candidate, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0115,38.57794847609824,Low Risk,37.0,40.944871190245614,5,0,0,1,"EGFR TKI candidate, High-grade morphology - aggressive features, Routine surveillance"
+HCMI-CMDC-0116,35.31473463588519,Low Risk,26.0,49.28683658971296,4,0,0,0,Routine surveillance
+HCMI-CMDC-0117,57.70566610710472,Intermediate Risk,62.0,51.2641652677618,10,1,0,1,"Consider DNA repair targeting agents, EGFR TKI candidate, Standard of care + close monitoring"
+HCMI-CMDC-0118,24.533661295079334,Low Risk,16.0,37.33415323769833,2,0,1,0,"KRAS inhibitor clinical trial eligible, Routine surveillance"
+HCMI-CMDC-0119,25.916423114709822,Low Risk,20.0,34.79105778677455,4,0,0,0,Routine surveillance
+HCMI-CMDC-0120,27.054203055210753,Low Risk,20.0,37.63550763802688,4,0,0,0,Routine surveillance
+HCMI-CMDC-0121,33.317590127090966,Low Risk,26.0,44.29397531772741,4,1,0,0,"Consider DNA repair targeting agents, Routine surveillance"
+HCMI-CMDC-0122,42.64257153964547,Intermediate Risk,41.0,45.106428849113684,7,0,0,0,Standard of care + close monitoring
+HCMI-CMDC-0123,20.357130167451604,Low Risk,5.0,43.39282541862901,1,0,0,0,Routine surveillance
+HCMI-CMDC-0124,45.14436769949448,Intermediate Risk,42.0,49.860919248736195,6,0,1,1,"KRAS inhibitor clinical trial eligible, EGFR TKI candidate, High-grade morphology - aggressive features"
+HCMI-CMDC-0125,49.38081545316727,Intermediate Risk,50.0,48.45203863291818,10,0,0,0,Standard of care + close monitoring
+HCMI-CMDC-0126,26.509677050972243,Low Risk,15.0,43.77419262743061,3,0,0,0,Routine surveillance
+HCMI-CMDC-0127,29.433924784512946,Low Risk,22.0,40.58481196128236,2,1,0,0,"Consider DNA repair targeting agents, Routine surveillance"
+HCMI-CMDC-0128,29.47815468209436,Low Risk,25.0,36.1953867052359,5,0,0,0,Routine surveillance
+HCMI-CMDC-0129,35.653431499558636,Low Risk,26.0,50.13357874889659,4,0,0,0,"High-grade morphology - aggressive features, Routine surveillance"
+HCMI-CMDC-0130,47.04896871774169,Intermediate Risk,42.0,54.622421794354224,6,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, Standard of care + close monitoring"
+HCMI-CMDC-0131,40.51700310307392,Intermediate Risk,31.0,54.79250775768479,5,0,1,0,"KRAS inhibitor clinical trial eligible, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0132,37.77020343555418,Low Risk,27.0,53.92550858888545,3,1,0,1,"Consider DNA repair targeting agents, EGFR TKI candidate, High-grade morphology - aggressive features"
+HCMI-CMDC-0133,52.47547564095933,Intermediate Risk,58.0,44.18868910239834,8,1,0,0,"Consider DNA repair targeting agents, Standard of care + close monitoring"
+HCMI-CMDC-0134,55.34852565813822,Intermediate Risk,56.0,54.37131414534554,10,0,0,0,"High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0135,42.61608611014931,Intermediate Risk,42.0,43.54021527537327,6,1,0,0,"Consider DNA repair targeting agents, Standard of care + close monitoring"
+HCMI-CMDC-0136,40.22905270420735,Intermediate Risk,36.0,46.57263176051836,6,0,1,0,"KRAS inhibitor clinical trial eligible, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0137,27.372741606482144,Low Risk,15.0,45.93185401620536,3,0,0,0,"High-grade morphology - aggressive features, Routine surveillance"
+HCMI-CMDC-0138,29.062021099239672,Low Risk,21.0,41.15505274809919,3,0,1,0,"KRAS inhibitor clinical trial eligible, Routine surveillance"
+HCMI-CMDC-0139,54.6562478124865,Intermediate Risk,58.0,49.640619531216245,8,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, Standard of care + close monitoring"
+HCMI-CMDC-0140,42.92007090181882,Intermediate Risk,46.0,38.30017725454705,8,1,0,0,"Consider DNA repair targeting agents, Standard of care + close monitoring"
+HCMI-CMDC-0141,33.42073820644121,Low Risk,31.0,37.05184551610302,5,0,1,0,"KRAS inhibitor clinical trial eligible, Routine surveillance"
+HCMI-CMDC-0142,58.88644036676277,Intermediate Risk,63.0,52.71610091690692,9,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, High-grade morphology - aggressive features"
+HCMI-CMDC-0143,35.52113109479917,Low Risk,30.0,43.80282773699794,6,0,0,0,Routine surveillance
+HCMI-CMDC-0144,21.066884504258972,Low Risk,10.0,37.667211260647434,2,0,0,0,Routine surveillance
+HCMI-CMDC-0145,55.49524418826418,Intermediate Risk,58.0,51.738110470660445,8,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, Standard of care + close monitoring"
+HCMI-CMDC-0146,42.344884356853555,Intermediate Risk,43.0,41.362210892133895,5,1,0,1,"Consider DNA repair targeting agents, EGFR TKI candidate, Standard of care + close monitoring"
+HCMI-CMDC-0147,50.65677052689189,Intermediate Risk,52.0,48.641926317229725,8,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, High proliferation rate - consider adjuvant therapy"
+HCMI-CMDC-0148,35.77073654837231,Low Risk,31.0,42.92684137093078,5,0,0,0,"High-grade morphology - aggressive features, Routine surveillance"
+HCMI-CMDC-0149,41.24480528594363,Intermediate Risk,40.0,43.112013214859076,8,0,0,0,Standard of care + close monitoring
+HCMI-CMDC-0150,29.88431332245813,Low Risk,25.0,37.21078330614532,5,0,0,0,Routine surveillance
+HCMI-CMDC-0151,31.24890709606496,Low Risk,26.0,39.12226774016241,4,1,0,0,"Consider DNA repair targeting agents, Routine surveillance"
+HCMI-CMDC-0152,55.75373471913616,Intermediate Risk,53.0,59.884336797840405,7,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, High-grade morphology - aggressive features"
+HCMI-CMDC-0153,36.850138569380384,Low Risk,36.0,38.125346423450964,6,1,0,0,"Consider DNA repair targeting agents, Routine surveillance"
+HCMI-CMDC-0154,42.953143153171055,Intermediate Risk,42.0,44.38285788292763,6,1,0,0,"Consider DNA repair targeting agents, Standard of care + close monitoring"
+HCMI-CMDC-0155,50.36905541612505,Intermediate Risk,53.0,46.42263854031263,7,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, Standard of care + close monitoring"
+HCMI-CMDC-0156,23.459940143268437,Low Risk,10.0,43.64985035817109,2,0,0,0,Routine surveillance
+HCMI-CMDC-0157,31.981132054484377,Low Risk,21.0,48.452830136210935,3,0,0,0,"High-grade morphology - aggressive features, Routine surveillance"
+HCMI-CMDC-0158,44.083167573425975,Intermediate Risk,42.0,47.20791893356493,6,0,1,0,"KRAS inhibitor clinical trial eligible, Standard of care + close monitoring"
+HCMI-CMDC-0159,63.88752355387645,Intermediate Risk,68.0,57.718808884691114,11,1,0,0,"Consider DNA repair targeting agents, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0160,42.2277536795616,Intermediate Risk,41.0,44.069384198904004,7,1,0,0,"Consider DNA repair targeting agents, Standard of care + close monitoring"
+HCMI-CMDC-0161,32.8570120348889,Low Risk,27.0,41.642530087222255,3,1,0,0,"Consider DNA repair targeting agents, Routine surveillance"
+HCMI-CMDC-0162,51.73232260521715,Intermediate Risk,47.0,58.83080651304288,7,1,0,0,"Consider DNA repair targeting agents, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0163,43.27402879696194,Intermediate Risk,41.0,46.68507199240485,7,1,0,0,"Consider DNA repair targeting agents, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0164,45.54868978714801,Intermediate Risk,42.0,50.87172446787002,6,1,0,0,"Consider DNA repair targeting agents, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0165,36.936981222643965,Low Risk,31.0,45.842453056609926,5,1,0,0,"Consider DNA repair targeting agents, Routine surveillance"
+HCMI-CMDC-0166,42.687815409638674,Intermediate Risk,41.0,45.21953852409669,7,0,0,0,Standard of care + close monitoring
+HCMI-CMDC-0167,23.7261825879916,Low Risk,11.0,42.81545646997901,1,0,0,0,Routine surveillance
+HCMI-CMDC-0168,32.80714794136294,Low Risk,26.0,43.01786985340736,4,0,0,1,"EGFR TKI candidate, Routine surveillance"
+HCMI-CMDC-0169,34.45197765093528,Low Risk,26.0,47.129944127338185,4,0,0,0,Routine surveillance
+HCMI-CMDC-0170,45.126330583543535,Intermediate Risk,47.0,42.31582645885884,7,0,1,0,"KRAS inhibitor clinical trial eligible, Standard of care + close monitoring"
+HCMI-CMDC-0171,36.90444276505223,Low Risk,36.0,38.26110691263058,6,0,0,0,Routine surveillance
+HCMI-CMDC-0172,26.170667304607008,Low Risk,21.0,33.92666826151752,3,1,0,0,"Consider DNA repair targeting agents, Routine surveillance"
+HCMI-CMDC-0173,45.71403699479674,Intermediate Risk,42.0,51.28509248699184,6,0,1,1,"KRAS inhibitor clinical trial eligible, EGFR TKI candidate, Standard of care + close monitoring"
+HCMI-CMDC-0174,55.332022018986024,Intermediate Risk,57.0,52.83005504746506,9,1,0,0,"Consider DNA repair targeting agents, Standard of care + close monitoring"
+HCMI-CMDC-0175,36.678110599045176,Low Risk,32.0,43.69527649761294,4,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, Routine surveillance"
+HCMI-CMDC-0176,41.721995803745855,Intermediate Risk,37.0,48.80498950936463,5,1,0,0,"Consider DNA repair targeting agents, High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0177,39.452652691097086,Low Risk,37.0,43.131631727742715,5,1,0,0,"Consider DNA repair targeting agents, Routine surveillance"
+HCMI-CMDC-0178,20.952704871008525,Low Risk,10.0,37.38176217752131,2,0,0,0,Routine surveillance
+HCMI-CMDC-0179,39.09743722519909,Low Risk,30.0,52.74359306299771,6,0,0,0,"High proliferation rate - consider adjuvant therapy, Routine surveillance"
+HCMI-CMDC-0180,40.69641112868585,Intermediate Risk,40.0,41.74102782171463,8,0,0,0,"High-grade morphology - aggressive features, Standard of care + close monitoring"
+HCMI-CMDC-0181,49.523088942406034,Intermediate Risk,48.0,51.8077223560151,6,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, Standard of care + close monitoring"
+HCMI-CMDC-0182,34.769967128585456,Low Risk,26.0,47.92491782146364,4,0,0,1,"EGFR TKI candidate, High-grade morphology - aggressive features, Routine surveillance"
+HCMI-CMDC-0183,35.04440851417791,Low Risk,26.0,48.61102128544478,4,0,1,0,"KRAS inhibitor clinical trial eligible, Routine surveillance"
+HCMI-CMDC-0184,35.25040454411725,Low Risk,26.0,49.126011360293134,4,1,0,0,"Consider DNA repair targeting agents, Routine surveillance"
+HCMI-CMDC-0185,38.79432374742797,Low Risk,32.0,48.9858093685699,4,0,1,1,"KRAS inhibitor clinical trial eligible, EGFR TKI candidate, Routine surveillance"
+HCMI-CMDC-0186,25.684999253960314,Low Risk,15.0,41.712498134900784,3,0,0,0,Routine surveillance
+HCMI-CMDC-0187,50.750819447288926,Intermediate Risk,52.0,48.87704861822231,8,1,0,1,"Consider DNA repair targeting agents, EGFR TKI candidate, Standard of care + close monitoring"
+HCMI-CMDC-0188,45.040902731004024,Intermediate Risk,41.0,51.10225682751006,7,0,0,1,"EGFR TKI candidate, Standard of care + close monitoring"
+HCMI-CMDC-0189,38.24638687012838,Low Risk,32.0,47.61596717532096,4,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, Routine surveillance"
+HCMI-CMDC-0190,44.88748325336731,Intermediate Risk,43.0,47.71870813341827,5,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, Standard of care + close monitoring"
+HCMI-CMDC-0191,39.686544059811204,Low Risk,36.0,45.216360149528015,6,0,0,0,"High-grade morphology - aggressive features, Routine surveillance"
+HCMI-CMDC-0192,42.16244630274546,Intermediate Risk,42.0,42.40611575686365,6,1,1,0,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, Standard of care + close monitoring"
+HCMI-CMDC-0193,45.34711719230159,Intermediate Risk,48.0,41.367792980753975,6,1,0,0,"Consider DNA repair targeting agents, Standard of care + close monitoring"
+HCMI-CMDC-0194,28.989738007000014,Low Risk,15.0,49.97434501750003,3,0,0,0,Routine surveillance
+HCMI-CMDC-0195,38.95607225924796,Low Risk,32.0,49.390180648119895,4,0,1,0,"KRAS inhibitor clinical trial eligible, High-grade morphology - aggressive features, Routine surveillance"
+HCMI-CMDC-0196,39.19408601807725,Low Risk,36.0,43.98521504519313,6,1,0,0,"Consider DNA repair targeting agents, Routine surveillance"
+HCMI-CMDC-0197,53.038949538537636,Intermediate Risk,53.0,53.097373846344084,7,1,0,1,"Consider DNA repair targeting agents, EGFR TKI candidate, High-grade morphology - aggressive features"
+HCMI-CMDC-0198,35.33294838807042,Low Risk,27.0,47.832370970176044,3,0,0,1,"EGFR TKI candidate, Routine surveillance"
+HCMI-CMDC-0199,27.45031283900011,Low Risk,15.0,46.12578209750027,3,0,0,0,Routine surveillance
+HCMI-CMDC-0200,58.86213900651758,Intermediate Risk,64.0,51.15534751629395,8,1,1,1,"Consider DNA repair targeting agents, KRAS inhibitor clinical trial eligible, EGFR TKI candidate"
