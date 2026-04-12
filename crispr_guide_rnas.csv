@@ -1,6 +1,7 @@
-,target,cancer_type,phase,status,patients
-NCT03057912,PD-1,Non-small cell lung cancer,Phase I,Active,12
-NCT03728361,NY-ESO-1,"Multiple myeloma, sarcoma",Phase I,Active,18
-NCT03399448,TCR,Various solid tumors,Phase I,Recruiting,35
-NCT04426669,HPV E6/E7,Cervical cancer,Phase I/II,Recruiting,45
-NCT03872479,"B2M, PD-1",Multiple myeloma,Phase I,Active,24
+Target_Gene,Guide_RNA,Efficiency,Structure_Score,Priority,Validation_Plan
+BRAF,GGTGATTTGGTCTAGCTACA,60,38.849999999999994,MEDIUM - Optimize delivery,Test in parallel with top guide
+EGFR,GGAATTAAAGAGAAGCAACA,51,8.999999999999996,LOW - Redesign needed,Consider alternative PAM sites
+KRAS,GACTCTGAAGATGTACCTAT,63,39.65,MEDIUM - Optimize delivery,Test in parallel with top guide
+MYC,CACGTCTATAGTAGAGCAAC,55,39.25,LOW - Redesign needed,Consider alternative PAM sites
+PIK3CA,GGAGCATCAGCATGACTTTG,60,38.4,MEDIUM - Optimize delivery,Test in parallel with top guide
+TP53,CACCATCCACTACAACTACA,50,-0.5000000000000018,LOW - Redesign needed,Consider alternative PAM sites
