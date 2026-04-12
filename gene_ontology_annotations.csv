@@ -1,0 +1,8 @@
+Gene,Biological_Processes,Molecular_Functions,Cellular_Components
+TP53,Apoptotic process; Negative regulation of apoptotic process,DNA binding; Transcription factor activity,Nucleus; Cytoplasm
+PIK3CA,Phosphatidylinositol phosphorylation; Phosphatidylinositol 3-kinase signaling,1-phosphatidylinositol-3-kinase activity; ATP binding,Cytoplasm; Plasma membrane
+KRAS,Signal transduction; Intracellular signal transduction,GTP binding; GTPase activity,Plasma membrane; Cytoplasm
+MYC,Regulation of transcription by RNA polymerase II; Cell proliferation,DNA-binding transcription factor activity; Protein binding,Nucleus; Nucleoplasm
+CDKN2A,Cell cycle arrest; Regulation of cell cycle,Cyclin-dependent protein serine/threonine kinase inhibitor activity; Protein binding,Nucleus; Cytoplasm
+EGFR,Transmembrane receptor signaling; Protein autophosphorylation,Protein kinase activity; ATP binding,Plasma membrane; Endosome
+RB1,Regulation of transcription by RNA polymerase II; Cell cycle arrest,DNA-binding transcription factor activity; Protein binding,Nucleus; Nucleoplasm
