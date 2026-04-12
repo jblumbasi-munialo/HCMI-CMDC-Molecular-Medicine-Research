@@ -1,0 +1,17 @@
+# CRISPR Results Summary Script
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Load guide RNAs
+guides = pd.read_csv('crispr_guide_rnas.csv')
+print(f"Total guides designed: {len(guides)}")
+print(f"High-quality guides (score >= 90): {len(guides[guides['Quality_Score'] >= 90])}")
+
+# Show top guides
+print("\nTop 5 Guide RNAs:")
+print(guides.nlargest(5, 'Quality_Score')[['Target_ Gene', 'Guide_RNA', 'Quality_Score']])
+
+# Load off-target analysis
+off_target = pd.read_csv('crispr_off_target_analysis.csv')
+print("\nOff-target summary:")
+print(off_target['Risk_Level'].value_counts())
