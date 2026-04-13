@@ -1,0 +1,179 @@
+[
+  {
+    "index": 0,
+    "timestamp": 1776072534.375138,
+    "hash": "988b2155bccacd9c6f5af9ad197dabccddc532e09cbf9ba7b197fa42ed66228b",
+    "previous_hash": "0",
+    "data": "Genesis Block - HCMI-CMDC Platform",
+    "nonce": 0
+  },
+  {
+    "index": 1,
+    "timestamp": 1776072534.3757985,
+    "hash": "000957c7e60600fb18ce1a2ba582bbd6975805ba72082ade7099d12d1cb12a96",
+    "previous_hash": "988b2155bccacd9c6f5af9ad197dabccddc532e09cbf9ba7b197fa42ed66228b",
+    "data": [
+      {
+        "type": "mutation",
+        "patient_id": "HCMI-CMDC-0159",
+        "gene": "TP53",
+        "timestamp": "2026-04-13T09:28:54.375564",
+        "analysis_version": "HCMI-CMDC_v1.0"
+      },
+      {
+        "type": "mutation",
+        "patient_id": "HCMI-CMDC-0159",
+        "gene": "KRAS",
+        "timestamp": "2026-04-13T09:28:54.375589",
+        "analysis_version": "HCMI-CMDC_v1.0"
+      },
+      {
+        "type": "mutation",
+        "patient_id": "HCMI-CMDC-0159",
+        "gene": "EGFR",
+        "timestamp": "2026-04-13T09:28:54.375594",
+        "analysis_version": "HCMI-CMDC_v1.0"
+      },
+      {
+        "type": "mutation",
+        "patient_id": "HCMI-CMDC-0035",
+        "gene": "TP53",
+        "timestamp": "2026-04-13T09:28:54.375600",
+        "analysis_version": "HCMI-CMDC_v1.0"
+      },
+      {
+        "type": "mutation",
+        "patient_id": "HCMI-CMDC-0035",
+        "gene": "KRAS",
+        "timestamp": "2026-04-13T09:28:54.375604",
+        "analysis_version": "HCMI-CMDC_v1.0"
+      },
+      {
+        "type": "mutation",
+        "patient_id": "HCMI-CMDC-0035",
+        "gene": "EGFR",
+        "timestamp": "2026-04-13T09:28:54.375608",
+        "analysis_version": "HCMI-CMDC_v1.0"
+      },
+      {
+        "type": "mutation",
+        "patient_id": "HCMI-CMDC-0058",
+        "gene": "TP53",
+        "timestamp": "2026-04-13T09:28:54.375612",
+        "analysis_version": "HCMI-CMDC_v1.0"
+      },
+      {
+        "type": "mutation",
+        "patient_id": "HCMI-CMDC-0058",
+        "gene": "KRAS",
+        "timestamp": "2026-04-13T09:28:54.375616",
+        "analysis_version": "HCMI-CMDC_v1.0"
+      },
+      {
+        "type": "mutation",
+        "patient_id": "HCMI-CMDC-0058",
+        "gene": "EGFR",
+        "timestamp": "2026-04-13T09:28:54.375620",
+        "analysis_version": "HCMI-CMDC_v1.0"
+      },
+      {
+        "type": "mutation",
+        "patient_id": "HCMI-CMDC-0018",
+        "gene": "TP53",
+        "timestamp": "2026-04-13T09:28:54.375624",
+        "analysis_version": "HCMI-CMDC_v1.0"
+      },
+      {
+        "type": "mutation",
+        "patient_id": "HCMI-CMDC-0018",
+        "gene": "KRAS",
+        "timestamp": "2026-04-13T09:28:54.375627",
+        "analysis_version": "HCMI-CMDC_v1.0"
+      },
+      {
+        "type": "mutation",
+        "patient_id": "HCMI-CMDC-0018",
+        "gene": "EGFR",
+        "timestamp": "2026-04-13T09:28:54.375631",
+        "analysis_version": "HCMI-CMDC_v1.0"
+      }
+    ],
+    "nonce": 3573
+  },
+  {
+    "index": 2,
+    "timestamp": 1776072534.77355,
+    "hash": "0008a8a48ecfd5ef60116329cbc1e2a06701ed641276660a37e00916e13c1a99",
+    "previous_hash": "000957c7e60600fb18ce1a2ba582bbd6975805ba72082ade7099d12d1cb12a96",
+    "data": [
+      {
+        "type": "drug_match",
+        "patient_id": "HCMI-CMDC-0159",
+        "drugs": [
+          "Osimertinib",
+          "Sotorasib"
+        ],
+        "confidence": 0.85,
+        "timestamp": "2026-04-13T09:28:54.773438"
+      },
+      {
+        "type": "drug_match",
+        "patient_id": "HCMI-CMDC-0035",
+        "drugs": [
+          "Osimertinib",
+          "Sotorasib"
+        ],
+        "confidence": 0.85,
+        "timestamp": "2026-04-13T09:28:54.773461"
+      },
+      {
+        "type": "drug_match",
+        "patient_id": "HCMI-CMDC-0058",
+        "drugs": [
+          "Osimertinib",
+          "Sotorasib"
+        ],
+        "confidence": 0.85,
+        "timestamp": "2026-04-13T09:28:54.773467"
+      },
+      {
+        "type": "drug_match",
+        "patient_id": "HCMI-CMDC-0018",
+        "drugs": [
+          "Osimertinib",
+          "Sotorasib"
+        ],
+        "confidence": 0.85,
+        "timestamp": "2026-04-13T09:28:54.773471"
+      }
+    ],
+    "nonce": 2050
+  },
+  {
+    "index": 3,
+    "timestamp": 1776072534.8849025,
+    "hash": "0007c25df128e057ee2ed4011c6a683936ea197c8254adf025e389d8726c547a",
+    "previous_hash": "0008a8a48ecfd5ef60116329cbc1e2a06701ed641276660a37e00916e13c1a99",
+    "data": [
+      {
+        "type": "provenance",
+        "step": "Mutation Calling",
+        "hash": "1b1ee0304616145838a4f2684a7623e9f65f8ace661cf61c86df63a908476d44",
+        "timestamp": "2026-04-13T09:28:54.884282"
+      },
+      {
+        "type": "provenance",
+        "step": "Drug Matching",
+        "hash": "fdc8b41add47ef3ce443dc2a51864b12110d778fcf0cc0d88877156cace311c3",
+        "timestamp": "2026-04-13T09:28:54.884532"
+      },
+      {
+        "type": "provenance",
+        "step": "CRISPR Design",
+        "hash": "8eaf45d0ee685e162f44175e9b185e0c990082264cffb61c52705ead8ce250fc",
+        "timestamp": "2026-04-13T09:28:54.884762"
+      }
+    ],
+    "nonce": 16122
+  }
+]
